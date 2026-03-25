@@ -1,0 +1,158 @@
+{
+  "seed": 2,
+  "code": "ALT-000002",
+  "title": "Battery Leap / Research Commonwealth",
+  "premise": "Seed 2 follows a world where dense storage goes mainstream decades early, spreading first through Arctic Gate and Lagos.",
+  "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+  "future": "planetary life organizes around public laboratories and restoration charters",
+  "differences": "prestige shifts from scarcity control to openly useful discovery. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around distributed energy.",
+  "vector": "distributed energy",
+  "prompt": "Near-Earth derivative world where dense storage goes mainstream decades early, reshaping Arctic Gate, Lagos, and London, ending in planetary life organizes around public laboratories and restoration charters.",
+  "physicalModel": {
+    "verticalExaggeration": 1.035,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": 88,
+    "climateBiasCelsius": -1.2000000000000002,
+    "baseColor": "#081f40"
+  },
+  "searchText": "battery leap dense storage goes mainstream decades early distributed energy research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters arctic gate lagos london",
+  "hotspots": [
+    {
+      "name": "Arctic Gate",
+      "lat": 80.4,
+      "lng": 15,
+      "detail": "Arctic Gate is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Lagos",
+      "lat": 4.3,
+      "lng": -5.4,
+      "detail": "Lagos becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "London",
+      "lat": 51.5,
+      "lng": -4.199999999999999,
+      "detail": "London shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1916,
+      "title": "Research Commonwealth Origin",
+      "summary": "In 1916, dense storage goes mainstream decades early.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1956,
+      "title": "Research Commonwealth Expansion",
+      "summary": "distributed energy reshapes the planet by 1956.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 2036,
+      "title": "Research Commonwealth Realignment",
+      "summary": "distributed energy reshapes the planet by 2036.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2176,
+      "title": "Research Commonwealth Far Future",
+      "summary": "distributed energy reshapes the planet by 2176.",
+      "future": "The branch culminates in planetary life organizes around public laboratories and restoration charters.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000002/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000002/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000002/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000002/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000002/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000002/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:51.775Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

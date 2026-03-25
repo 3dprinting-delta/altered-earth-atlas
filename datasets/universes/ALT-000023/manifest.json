@@ -1,0 +1,158 @@
+{
+  "seed": 23,
+  "code": "ALT-000023",
+  "title": "Ocean Cities / Research Commonwealth",
+  "premise": "Seed 23 follows a world where desalination ships remake water politics along every coast, spreading first through Tokyo Bay and Mumbai.",
+  "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+  "future": "planetary life organizes around public laboratories and restoration charters",
+  "differences": "prestige shifts from scarcity control to openly useful discovery. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around maritime urbanism.",
+  "vector": "maritime urbanism",
+  "prompt": "Near-Earth derivative world where desalination ships remake water politics along every coast, reshaping Tokyo Bay, Mumbai, and Lagos, ending in planetary life organizes around public laboratories and restoration charters.",
+  "physicalModel": {
+    "verticalExaggeration": 1.07,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": 0,
+    "climateBiasCelsius": 0.8,
+    "baseColor": "#062942"
+  },
+  "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters tokyo bay mumbai lagos",
+  "hotspots": [
+    {
+      "name": "Tokyo Bay",
+      "lat": 35.6,
+      "lng": 148.1,
+      "detail": "Tokyo Bay is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Mumbai",
+      "lat": 21.2,
+      "lng": 72.8,
+      "detail": "Mumbai becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Lagos",
+      "lat": 4.1,
+      "lng": 7.5,
+      "detail": "Lagos shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1821,
+      "title": "Research Commonwealth Origin",
+      "summary": "In 1821, desalination ships remake water politics along every coast.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1861,
+      "title": "Research Commonwealth Expansion",
+      "summary": "maritime urbanism reshapes the planet by 1861.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 1941,
+      "title": "Research Commonwealth Realignment",
+      "summary": "maritime urbanism reshapes the planet by 1941.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2081,
+      "title": "Research Commonwealth Far Future",
+      "summary": "maritime urbanism reshapes the planet by 2081.",
+      "future": "The branch culminates in planetary life organizes around public laboratories and restoration charters.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000023/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000023/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000023/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000023/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000023/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000023/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.836Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

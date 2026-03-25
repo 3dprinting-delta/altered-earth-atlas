@@ -1,0 +1,13 @@
+{
+  "name": "altered-earth-atlas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Standalone alternate-Earth viewer with precomputed geospatial branch datasets.",
+  "scripts": {
+    "generate:datasets": "node scripts/generate-datasets.js",
+    "generate:geostack": "node scripts/build-geostack.js",
+    "generate:terrain-tiles": "node scripts/build-terrain-tiles.js",
+    "import:real-sources": "node scripts/import-real-sources.js",
+    "generate:all": "node scripts/generate-datasets.js && node scripts/build-geostack.js && node scripts/build-terrain-tiles.js"
+  }
+}

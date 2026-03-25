@@ -1,0 +1,158 @@
+{
+  "seed": 14,
+  "code": "ALT-000014",
+  "title": "Planetary Watch / Prepared Planet",
+  "premise": "Seed 14 follows a world where asteroid defense becomes a planetary mission after a sky shock, spreading first through Cairo and Sydney Shelf.",
+  "summary": "preparedness culture becomes the dominant organizing logic of this branch.",
+  "future": "Earth expands into orbit with resilience engineering as a civic identity",
+  "differences": "simulations and rehearsals become more trusted than panic politics. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around preparedness culture.",
+  "vector": "preparedness culture",
+  "prompt": "Near-Earth derivative world where asteroid defense becomes a planetary mission after a sky shock, reshaping Cairo, Sydney Shelf, and Mumbai, ending in Earth expands into orbit with resilience engineering as a civic identity.",
+  "physicalModel": {
+    "verticalExaggeration": 1.07,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": -22,
+    "climateBiasCelsius": -2,
+    "baseColor": "#081f40"
+  },
+  "searchText": "planetary watch asteroid defense becomes a planetary mission after a sky shock preparedness culture prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity cairo sydney shelf mumbai",
+  "hotspots": [
+    {
+      "name": "Cairo",
+      "lat": 27.6,
+      "lng": 35.2,
+      "detail": "Cairo is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Sydney Shelf",
+      "lat": -33.8,
+      "lng": 146.79999999999998,
+      "detail": "Sydney Shelf becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Mumbai",
+      "lat": 21.4,
+      "lng": 72.8,
+      "detail": "Mumbai shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1908,
+      "title": "Prepared Planet Origin",
+      "summary": "In 1908, asteroid defense becomes a planetary mission after a sky shock.",
+      "future": "simulations and rehearsals become more trusted than panic politics",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1948,
+      "title": "Prepared Planet Expansion",
+      "summary": "preparedness culture reshapes the planet by 1948.",
+      "future": "simulations and rehearsals become more trusted than panic politics",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 2028,
+      "title": "Prepared Planet Realignment",
+      "summary": "preparedness culture reshapes the planet by 2028.",
+      "future": "simulations and rehearsals become more trusted than panic politics",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2168,
+      "title": "Prepared Planet Far Future",
+      "summary": "preparedness culture reshapes the planet by 2168.",
+      "future": "The branch culminates in Earth expands into orbit with resilience engineering as a civic identity.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000014/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000014/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000014/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000014/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000014/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000014/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.375Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

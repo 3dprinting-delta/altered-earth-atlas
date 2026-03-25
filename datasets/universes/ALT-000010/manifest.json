@@ -1,0 +1,158 @@
+{
+  "seed": 10,
+  "code": "ALT-000010",
+  "title": "Monsoon Compute / Pelagic Union",
+  "premise": "Seed 10 follows a world where mesh forecasting networks arrive before consumer social media, spreading first through Arctic Gate and Lagos.",
+  "summary": "civic computation becomes the dominant organizing logic of this branch.",
+  "future": "floating districts and reef metropolises become the dominant urban form",
+  "differences": "ports and current routes matter more than old inland power centers. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around civic computation.",
+  "vector": "civic computation",
+  "prompt": "Near-Earth derivative world where mesh forecasting networks arrive before consumer social media, reshaping Arctic Gate, Lagos, and London, ending in floating districts and reef metropolises become the dominant urban form.",
+  "physicalModel": {
+    "verticalExaggeration": 1.07,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": -66,
+    "climateBiasCelsius": 2,
+    "baseColor": "#081f40"
+  },
+  "searchText": "monsoon compute mesh forecasting networks arrive before consumer social media civic computation pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form arctic gate lagos london",
+  "hotspots": [
+    {
+      "name": "Arctic Gate",
+      "lat": 78,
+      "lng": 15,
+      "detail": "Arctic Gate is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Lagos",
+      "lat": 8.7,
+      "lng": -5.4,
+      "detail": "Lagos becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "London",
+      "lat": 49.1,
+      "lng": -4.199999999999999,
+      "detail": "London shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1988,
+      "title": "Pelagic Union Origin",
+      "summary": "In 1988, mesh forecasting networks arrive before consumer social media.",
+      "future": "ports and current routes matter more than old inland power centers",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 2028,
+      "title": "Pelagic Union Expansion",
+      "summary": "civic computation reshapes the planet by 2028.",
+      "future": "ports and current routes matter more than old inland power centers",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 2108,
+      "title": "Pelagic Union Realignment",
+      "summary": "civic computation reshapes the planet by 2108.",
+      "future": "ports and current routes matter more than old inland power centers",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2248,
+      "title": "Pelagic Union Far Future",
+      "summary": "civic computation reshapes the planet by 2248.",
+      "future": "The branch culminates in floating districts and reef metropolises become the dominant urban form.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000010/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000010/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000010/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000010/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000010/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000010/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.183Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

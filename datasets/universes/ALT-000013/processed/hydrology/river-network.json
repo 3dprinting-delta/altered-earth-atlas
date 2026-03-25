@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "Sydney Shelf",
+        "mouth": "Cairo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            159.6,
+            -33.8
+          ],
+          [
+            95.3,
+            5.200000000000003
+          ],
+          [
+            31,
+            32.2
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "Cairo",
+        "mouth": "Tokyo Bay"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31,
+            32.2
+          ],
+          [
+            87.39999999999999,
+            38.7
+          ],
+          [
+            143.79999999999998,
+            33.2
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "Tokyo Bay",
+        "mouth": "Sydney Shelf"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            143.79999999999998,
+            33.2
+          ],
+          [
+            151.7,
+            5.700000000000003
+          ],
+          [
+            159.6,
+            -33.8
+          ]
+        ]
+      }
+    }
+  ]
+}

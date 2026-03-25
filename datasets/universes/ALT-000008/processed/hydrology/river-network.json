@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "London",
+        "mouth": "Amazon Basin"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.3,
+            53.9
+          ],
+          [
+            -29.25,
+            29.849999999999998
+          ],
+          [
+            -54.2,
+            -6.2
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "Amazon Basin",
+        "mouth": "Cairo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -54.2,
+            -6.2
+          ],
+          [
+            -15.700000000000001,
+            17.9
+          ],
+          [
+            22.8,
+            30
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "Cairo",
+        "mouth": "London"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.8,
+            30
+          ],
+          [
+            9.25,
+            47.95
+          ],
+          [
+            -4.3,
+            53.9
+          ]
+        ]
+      }
+    }
+  ]
+}

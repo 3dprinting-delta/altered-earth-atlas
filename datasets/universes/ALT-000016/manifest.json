@@ -1,0 +1,158 @@
+{
+  "seed": 16,
+  "code": "ALT-000016",
+  "title": "Open Printing / Soft Grid Era",
+  "premise": "Seed 16 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through London and Amazon Basin.",
+  "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+  "future": "decentralized fabrication belts replace many fossil-era chokepoints",
+  "differences": "local abundance rewrites housing, industry, and diplomacy from below. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around knowledge acceleration.",
+  "vector": "knowledge acceleration",
+  "prompt": "Near-Earth derivative world where trade-port printing spreads before monarchies can lock it down, reshaping London, Amazon Basin, and Cairo, ending in decentralized fabrication belts replace many fossil-era chokepoints.",
+  "physicalModel": {
+    "verticalExaggeration": 1.21,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": -66,
+    "climateBiasCelsius": 0.8,
+    "baseColor": "#052743"
+  },
+  "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints london amazon basin cairo",
+  "hotspots": [
+    {
+      "name": "London",
+      "lat": 51.5,
+      "lng": 4.1000000000000005,
+      "detail": "London is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Amazon Basin",
+      "lat": -1.7999999999999998,
+      "lng": -67.4,
+      "detail": "Amazon Basin becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Cairo",
+      "lat": 27.6,
+      "lng": 31,
+      "detail": "Cairo shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1439,
+      "title": "Soft Grid Era Origin",
+      "summary": "In 1439, trade-port printing spreads before monarchies can lock it down.",
+      "future": "local abundance rewrites housing, industry, and diplomacy from below",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1479,
+      "title": "Soft Grid Era Expansion",
+      "summary": "knowledge acceleration reshapes the planet by 1479.",
+      "future": "local abundance rewrites housing, industry, and diplomacy from below",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 1559,
+      "title": "Soft Grid Era Realignment",
+      "summary": "knowledge acceleration reshapes the planet by 1559.",
+      "future": "local abundance rewrites housing, industry, and diplomacy from below",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 1699,
+      "title": "Soft Grid Era Far Future",
+      "summary": "knowledge acceleration reshapes the planet by 1699.",
+      "future": "The branch culminates in decentralized fabrication belts replace many fossil-era chokepoints.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000016/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000016/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000016/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000016/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000016/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000016/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.487Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

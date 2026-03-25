@@ -1,0 +1,694 @@
+{
+  "format": "heightmap-json-v1",
+  "tilingScheme": "geographic",
+  "minZoom": 0,
+  "maxZoom": 3,
+  "tileSize": 32,
+  "template": "./processed/terrain/tiles/{z}/{x}/{y}.json",
+  "stats": {
+    "minElevationMeters": -1481,
+    "maxElevationMeters": 3321
+  },
+  "tiles": [
+    {
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "path": "./processed/terrain/tiles/0/0/0.json",
+      "minElevationMeters": -1354,
+      "maxElevationMeters": 1928
+    },
+    {
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "path": "./processed/terrain/tiles/1/0/0.json",
+      "minElevationMeters": -1029,
+      "maxElevationMeters": 2214
+    },
+    {
+      "z": 1,
+      "x": 0,
+      "y": 1,
+      "path": "./processed/terrain/tiles/1/0/1.json",
+      "minElevationMeters": -1354,
+      "maxElevationMeters": 2115
+    },
+    {
+      "z": 1,
+      "x": 1,
+      "y": 0,
+      "path": "./processed/terrain/tiles/1/1/0.json",
+      "minElevationMeters": -974,
+      "maxElevationMeters": 2251
+    },
+    {
+      "z": 1,
+      "x": 1,
+      "y": 1,
+      "path": "./processed/terrain/tiles/1/1/1.json",
+      "minElevationMeters": -953,
+      "maxElevationMeters": 2110
+    },
+    {
+      "z": 2,
+      "x": 0,
+      "y": 0,
+      "path": "./processed/terrain/tiles/2/0/0.json",
+      "minElevationMeters": -1013,
+      "maxElevationMeters": 2214
+    },
+    {
+      "z": 2,
+      "x": 0,
+      "y": 1,
+      "path": "./processed/terrain/tiles/2/0/1.json",
+      "minElevationMeters": -1129,
+      "maxElevationMeters": 1721
+    },
+    {
+      "z": 2,
+      "x": 0,
+      "y": 2,
+      "path": "./processed/terrain/tiles/2/0/2.json",
+      "minElevationMeters": -1159,
+      "maxElevationMeters": 2190
+    },
+    {
+      "z": 2,
+      "x": 0,
+      "y": 3,
+      "path": "./processed/terrain/tiles/2/0/3.json",
+      "minElevationMeters": -1354,
+      "maxElevationMeters": 2115
+    },
+    {
+      "z": 2,
+      "x": 1,
+      "y": 0,
+      "path": "./processed/terrain/tiles/2/1/0.json",
+      "minElevationMeters": -1029,
+      "maxElevationMeters": 2063
+    },
+    {
+      "z": 2,
+      "x": 1,
+      "y": 1,
+      "path": "./processed/terrain/tiles/2/1/1.json",
+      "minElevationMeters": -890,
+      "maxElevationMeters": 1861
+    },
+    {
+      "z": 2,
+      "x": 1,
+      "y": 2,
+      "path": "./processed/terrain/tiles/2/1/2.json",
+      "minElevationMeters": -840,
+      "maxElevationMeters": 1953
+    },
+    {
+      "z": 2,
+      "x": 1,
+      "y": 3,
+      "path": "./processed/terrain/tiles/2/1/3.json",
+      "minElevationMeters": -986,
+      "maxElevationMeters": 2032
+    },
+    {
+      "z": 2,
+      "x": 2,
+      "y": 0,
+      "path": "./processed/terrain/tiles/2/2/0.json",
+      "minElevationMeters": -984,
+      "maxElevationMeters": 2251
+    },
+    {
+      "z": 2,
+      "x": 2,
+      "y": 1,
+      "path": "./processed/terrain/tiles/2/2/1.json",
+      "minElevationMeters": -947,
+      "maxElevationMeters": 1781
+    },
+    {
+      "z": 2,
+      "x": 2,
+      "y": 2,
+      "path": "./processed/terrain/tiles/2/2/2.json",
+      "minElevationMeters": -729,
+      "maxElevationMeters": 2211
+    },
+    {
+      "z": 2,
+      "x": 2,
+      "y": 3,
+      "path": "./processed/terrain/tiles/2/2/3.json",
+      "minElevationMeters": -1099,
+      "maxElevationMeters": 2097
+    },
+    {
+      "z": 2,
+      "x": 3,
+      "y": 0,
+      "path": "./processed/terrain/tiles/2/3/0.json",
+      "minElevationMeters": -1008,
+      "maxElevationMeters": 2271
+    },
+    {
+      "z": 2,
+      "x": 3,
+      "y": 1,
+      "path": "./processed/terrain/tiles/2/3/1.json",
+      "minElevationMeters": -947,
+      "maxElevationMeters": 2216
+    },
+    {
+      "z": 2,
+      "x": 3,
+      "y": 2,
+      "path": "./processed/terrain/tiles/2/3/2.json",
+      "minElevationMeters": -1232,
+      "maxElevationMeters": 2211
+    },
+    {
+      "z": 2,
+      "x": 3,
+      "y": 3,
+      "path": "./processed/terrain/tiles/2/3/3.json",
+      "minElevationMeters": -1321,
+      "maxElevationMeters": 2402
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/0/0.json",
+      "minElevationMeters": -958,
+      "maxElevationMeters": 3122
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/0/1.json",
+      "minElevationMeters": -890,
+      "maxElevationMeters": 1963
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/0/2.json",
+      "minElevationMeters": -591,
+      "maxElevationMeters": 1970
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/0/3.json",
+      "minElevationMeters": -1157,
+      "maxElevationMeters": 1725
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/0/4.json",
+      "minElevationMeters": -1200,
+      "maxElevationMeters": 2190
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/0/5.json",
+      "minElevationMeters": -1060,
+      "maxElevationMeters": 1986
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/0/6.json",
+      "minElevationMeters": -681,
+      "maxElevationMeters": 2037
+    },
+    {
+      "z": 3,
+      "x": 0,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/0/7.json",
+      "minElevationMeters": -1354,
+      "maxElevationMeters": 1959
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/1/0.json",
+      "minElevationMeters": -1183,
+      "maxElevationMeters": 1760
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/1/1.json",
+      "minElevationMeters": -816,
+      "maxElevationMeters": 1811
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/1/2.json",
+      "minElevationMeters": -1131,
+      "maxElevationMeters": 1457
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/1/3.json",
+      "minElevationMeters": -685,
+      "maxElevationMeters": 1605
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/1/4.json",
+      "minElevationMeters": -764,
+      "maxElevationMeters": 1834
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/1/5.json",
+      "minElevationMeters": -759,
+      "maxElevationMeters": 1836
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/1/6.json",
+      "minElevationMeters": -820,
+      "maxElevationMeters": 1462
+    },
+    {
+      "z": 3,
+      "x": 1,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/1/7.json",
+      "minElevationMeters": -745,
+      "maxElevationMeters": 2190
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/2/0.json",
+      "minElevationMeters": -913,
+      "maxElevationMeters": 2260
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/2/1.json",
+      "minElevationMeters": -512,
+      "maxElevationMeters": 1926
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/2/2.json",
+      "minElevationMeters": -1155,
+      "maxElevationMeters": 1515
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/2/3.json",
+      "minElevationMeters": -744,
+      "maxElevationMeters": 1971
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/2/4.json",
+      "minElevationMeters": -948,
+      "maxElevationMeters": 1529
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/2/5.json",
+      "minElevationMeters": -739,
+      "maxElevationMeters": 2293
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/2/6.json",
+      "minElevationMeters": -769,
+      "maxElevationMeters": 1250
+    },
+    {
+      "z": 3,
+      "x": 2,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/2/7.json",
+      "minElevationMeters": -777,
+      "maxElevationMeters": 2054
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/3/0.json",
+      "minElevationMeters": -1029,
+      "maxElevationMeters": 2330
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/3/1.json",
+      "minElevationMeters": -765,
+      "maxElevationMeters": 1590
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/3/2.json",
+      "minElevationMeters": -704,
+      "maxElevationMeters": 1744
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/3/3.json",
+      "minElevationMeters": -646,
+      "maxElevationMeters": 1765
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/3/4.json",
+      "minElevationMeters": -653,
+      "maxElevationMeters": 1962
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/3/5.json",
+      "minElevationMeters": -853,
+      "maxElevationMeters": 2081
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/3/6.json",
+      "minElevationMeters": -893,
+      "maxElevationMeters": 1855
+    },
+    {
+      "z": 3,
+      "x": 3,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/3/7.json",
+      "minElevationMeters": -1012,
+      "maxElevationMeters": 1890
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/4/0.json",
+      "minElevationMeters": -1101,
+      "maxElevationMeters": 2718
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/4/1.json",
+      "minElevationMeters": -923,
+      "maxElevationMeters": 1964
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/4/2.json",
+      "minElevationMeters": -770,
+      "maxElevationMeters": 1794
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/4/3.json",
+      "minElevationMeters": -723,
+      "maxElevationMeters": 1781
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/4/4.json",
+      "minElevationMeters": -709,
+      "maxElevationMeters": 1742
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/4/5.json",
+      "minElevationMeters": -528,
+      "maxElevationMeters": 1953
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/4/6.json",
+      "minElevationMeters": -458,
+      "maxElevationMeters": 1758
+    },
+    {
+      "z": 3,
+      "x": 4,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/4/7.json",
+      "minElevationMeters": -1183,
+      "maxElevationMeters": 1827
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/5/0.json",
+      "minElevationMeters": -924,
+      "maxElevationMeters": 1981
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/5/1.json",
+      "minElevationMeters": -927,
+      "maxElevationMeters": 1771
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/5/2.json",
+      "minElevationMeters": -790,
+      "maxElevationMeters": 1437
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/5/3.json",
+      "minElevationMeters": -962,
+      "maxElevationMeters": 1900
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/5/4.json",
+      "minElevationMeters": -688,
+      "maxElevationMeters": 2391
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/5/5.json",
+      "minElevationMeters": -729,
+      "maxElevationMeters": 1386
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/5/6.json",
+      "minElevationMeters": -889,
+      "maxElevationMeters": 1767
+    },
+    {
+      "z": 3,
+      "x": 5,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/5/7.json",
+      "minElevationMeters": -1099,
+      "maxElevationMeters": 2097
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/6/0.json",
+      "minElevationMeters": -1027,
+      "maxElevationMeters": 1278
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/6/1.json",
+      "minElevationMeters": -1036,
+      "maxElevationMeters": 1925
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/6/2.json",
+      "minElevationMeters": -846,
+      "maxElevationMeters": 2247
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/6/3.json",
+      "minElevationMeters": -991,
+      "maxElevationMeters": 1337
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/6/4.json",
+      "minElevationMeters": -948,
+      "maxElevationMeters": 2211
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/6/5.json",
+      "minElevationMeters": -675,
+      "maxElevationMeters": 1523
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/6/6.json",
+      "minElevationMeters": -906,
+      "maxElevationMeters": 1899
+    },
+    {
+      "z": 3,
+      "x": 6,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/6/7.json",
+      "minElevationMeters": -1044,
+      "maxElevationMeters": 1665
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 0,
+      "path": "./processed/terrain/tiles/3/7/0.json",
+      "minElevationMeters": -1044,
+      "maxElevationMeters": 2356
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 1,
+      "path": "./processed/terrain/tiles/3/7/1.json",
+      "minElevationMeters": -1122,
+      "maxElevationMeters": 2095
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 2,
+      "path": "./processed/terrain/tiles/3/7/2.json",
+      "minElevationMeters": -1248,
+      "maxElevationMeters": 1879
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 3,
+      "path": "./processed/terrain/tiles/3/7/3.json",
+      "minElevationMeters": -736,
+      "maxElevationMeters": 1894
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 4,
+      "path": "./processed/terrain/tiles/3/7/4.json",
+      "minElevationMeters": -1300,
+      "maxElevationMeters": 2568
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 5,
+      "path": "./processed/terrain/tiles/3/7/5.json",
+      "minElevationMeters": -920,
+      "maxElevationMeters": 1744
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 6,
+      "path": "./processed/terrain/tiles/3/7/6.json",
+      "minElevationMeters": -1128,
+      "maxElevationMeters": 1828
+    },
+    {
+      "z": 3,
+      "x": 7,
+      "y": 7,
+      "path": "./processed/terrain/tiles/3/7/7.json",
+      "minElevationMeters": -1321,
+      "maxElevationMeters": 2402
+    }
+  ]
+}

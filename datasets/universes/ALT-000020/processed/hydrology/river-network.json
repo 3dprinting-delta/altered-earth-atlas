@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "Mumbai",
+        "mouth": "Tokyo Bay"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            64.39999999999999,
+            21.4
+          ],
+          [
+            104.25,
+            33.4
+          ],
+          [
+            144.1,
+            33.4
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "Tokyo Bay",
+        "mouth": "Arctic Gate"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            144.1,
+            33.4
+          ],
+          [
+            83.64999999999999,
+            61.7
+          ],
+          [
+            23.2,
+            78
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "Arctic Gate",
+        "mouth": "Mumbai"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.2,
+            78
+          ],
+          [
+            43.8,
+            55.7
+          ],
+          [
+            64.39999999999999,
+            21.4
+          ]
+        ]
+      }
+    }
+  ]
+}

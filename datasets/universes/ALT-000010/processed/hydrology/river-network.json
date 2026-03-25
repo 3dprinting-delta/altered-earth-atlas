@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "Arctic Gate",
+        "mouth": "Lagos"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15,
+            78
+          ],
+          [
+            4.8,
+            49.35
+          ],
+          [
+            -5.4,
+            8.7
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "Lagos",
+        "mouth": "London"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.4,
+            8.7
+          ],
+          [
+            -4.8,
+            34.9
+          ],
+          [
+            -4.199999999999999,
+            49.1
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "London",
+        "mouth": "Arctic Gate"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.199999999999999,
+            49.1
+          ],
+          [
+            5.4,
+            69.55
+          ],
+          [
+            15,
+            78
+          ]
+        ]
+      }
+    }
+  ]
+}

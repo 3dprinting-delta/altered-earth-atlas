@@ -1,0 +1,158 @@
+{
+  "seed": 17,
+  "code": "ALT-000017",
+  "title": "Battery Leap / Soft Grid Era",
+  "premise": "Seed 17 follows a world where dense storage goes mainstream decades early, spreading first through Lagos and Arctic Gate.",
+  "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+  "future": "decentralized fabrication belts replace many fossil-era chokepoints",
+  "differences": "local abundance rewrites housing, industry, and diplomacy from below. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around distributed energy.",
+  "vector": "distributed energy",
+  "prompt": "Near-Earth derivative world where dense storage goes mainstream decades early, reshaping Lagos, Arctic Gate, and Amazon Basin, ending in decentralized fabrication belts replace many fossil-era chokepoints.",
+  "physicalModel": {
+    "verticalExaggeration": 1.105,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": 66,
+    "climateBiasCelsius": 0.4,
+    "baseColor": "#0b213d"
+  },
+  "searchText": "battery leap dense storage goes mainstream decades early distributed energy soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints lagos arctic gate amazon basin",
+  "hotspots": [
+    {
+      "name": "Lagos",
+      "lat": 6.5,
+      "lng": -5,
+      "detail": "Lagos is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Arctic Gate",
+      "lat": 80.2,
+      "lng": 19.4,
+      "detail": "Arctic Gate becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Amazon Basin",
+      "lat": -6.4,
+      "lng": -54.8,
+      "detail": "Amazon Basin shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1916,
+      "title": "Soft Grid Era Origin",
+      "summary": "In 1916, dense storage goes mainstream decades early.",
+      "future": "local abundance rewrites housing, industry, and diplomacy from below",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1956,
+      "title": "Soft Grid Era Expansion",
+      "summary": "distributed energy reshapes the planet by 1956.",
+      "future": "local abundance rewrites housing, industry, and diplomacy from below",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 2036,
+      "title": "Soft Grid Era Realignment",
+      "summary": "distributed energy reshapes the planet by 2036.",
+      "future": "local abundance rewrites housing, industry, and diplomacy from below",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2176,
+      "title": "Soft Grid Era Far Future",
+      "summary": "distributed energy reshapes the planet by 2176.",
+      "future": "The branch culminates in decentralized fabrication belts replace many fossil-era chokepoints.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000017/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000017/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000017/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000017/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000017/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000017/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.537Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

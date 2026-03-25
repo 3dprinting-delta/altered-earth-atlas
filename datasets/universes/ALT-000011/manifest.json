@@ -1,0 +1,158 @@
+{
+  "seed": 11,
+  "code": "ALT-000011",
+  "title": "Open Printing / Prepared Planet",
+  "premise": "Seed 11 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through Amazon Basin and London.",
+  "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+  "future": "Earth expands into orbit with resilience engineering as a civic identity",
+  "differences": "simulations and rehearsals become more trusted than panic politics. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around knowledge acceleration.",
+  "vector": "knowledge acceleration",
+  "prompt": "Near-Earth derivative world where trade-port printing spreads before monarchies can lock it down, reshaping Amazon Basin, London, and Sydney Shelf, ending in Earth expands into orbit with resilience engineering as a civic identity.",
+  "physicalModel": {
+    "verticalExaggeration": 1.21,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": -88,
+    "climateBiasCelsius": 1.6,
+    "baseColor": "#062942"
+  },
+  "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity amazon basin london sydney shelf",
+  "hotspots": [
+    {
+      "name": "Amazon Basin",
+      "lat": -6.4,
+      "lng": -67.2,
+      "detail": "Amazon Basin is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "London",
+      "lat": 51.5,
+      "lng": 8.700000000000001,
+      "detail": "London becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Sydney Shelf",
+      "lat": -31.4,
+      "lng": 143,
+      "detail": "Sydney Shelf shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1439,
+      "title": "Prepared Planet Origin",
+      "summary": "In 1439, trade-port printing spreads before monarchies can lock it down.",
+      "future": "simulations and rehearsals become more trusted than panic politics",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1479,
+      "title": "Prepared Planet Expansion",
+      "summary": "knowledge acceleration reshapes the planet by 1479.",
+      "future": "simulations and rehearsals become more trusted than panic politics",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 1559,
+      "title": "Prepared Planet Realignment",
+      "summary": "knowledge acceleration reshapes the planet by 1559.",
+      "future": "simulations and rehearsals become more trusted than panic politics",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 1699,
+      "title": "Prepared Planet Far Future",
+      "summary": "knowledge acceleration reshapes the planet by 1699.",
+      "future": "The branch culminates in Earth expands into orbit with resilience engineering as a civic identity.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000011/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000011/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000011/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000011/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000011/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000011/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.231Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

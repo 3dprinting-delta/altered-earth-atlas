@@ -1,0 +1,158 @@
+{
+  "seed": 5,
+  "code": "ALT-000005",
+  "title": "Monsoon Compute / Research Commonwealth",
+  "premise": "Seed 5 follows a world where mesh forecasting networks arrive before consumer social media, spreading first through Sydney Shelf and Cairo.",
+  "summary": "civic computation becomes the dominant organizing logic of this branch.",
+  "future": "planetary life organizes around public laboratories and restoration charters",
+  "differences": "prestige shifts from scarcity control to openly useful discovery. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around civic computation.",
+  "vector": "civic computation",
+  "prompt": "Near-Earth derivative world where mesh forecasting networks arrive before consumer social media, reshaping Sydney Shelf, Cairo, and Tokyo Bay, ending in planetary life organizes around public laboratories and restoration charters.",
+  "physicalModel": {
+    "verticalExaggeration": 1,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": 0,
+    "climateBiasCelsius": 1.6,
+    "baseColor": "#0b213d"
+  },
+  "searchText": "monsoon compute mesh forecasting networks arrive before consumer social media civic computation research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters sydney shelf cairo tokyo bay",
+  "hotspots": [
+    {
+      "name": "Sydney Shelf",
+      "lat": -33.8,
+      "lng": 159.6,
+      "detail": "Sydney Shelf is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Cairo",
+      "lat": 32.2,
+      "lng": 31,
+      "detail": "Cairo becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Tokyo Bay",
+      "lat": 33.2,
+      "lng": 143.79999999999998,
+      "detail": "Tokyo Bay shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1988,
+      "title": "Research Commonwealth Origin",
+      "summary": "In 1988, mesh forecasting networks arrive before consumer social media.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 2028,
+      "title": "Research Commonwealth Expansion",
+      "summary": "civic computation reshapes the planet by 2028.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 2108,
+      "title": "Research Commonwealth Realignment",
+      "summary": "civic computation reshapes the planet by 2108.",
+      "future": "prestige shifts from scarcity control to openly useful discovery",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2248,
+      "title": "Research Commonwealth Far Future",
+      "summary": "civic computation reshapes the planet by 2248.",
+      "future": "The branch culminates in planetary life organizes around public laboratories and restoration charters.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000005/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000005/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000005/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000005/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000005/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000005/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:51.933Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

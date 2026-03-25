@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "Tokyo Bay",
+        "mouth": "Mumbai"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.5,
+            33.2
+          ],
+          [
+            108.55,
+            32.1
+          ],
+          [
+            81.6,
+            19
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "Mumbai",
+        "mouth": "Lagos"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            81.6,
+            19
+          ],
+          [
+            38.4,
+            19.95
+          ],
+          [
+            -4.799999999999999,
+            8.9
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "Lagos",
+        "mouth": "Tokyo Bay"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.799999999999999,
+            8.9
+          ],
+          [
+            65.35,
+            27.05
+          ],
+          [
+            135.5,
+            33.2
+          ]
+        ]
+      }
+    }
+  ]
+}

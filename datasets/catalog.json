@@ -1,0 +1,245 @@
+{
+  "generatedAt": "2026-03-25T03:32:24.272Z",
+  "universes": [
+    {
+      "seed": 1,
+      "code": "ALT-000001",
+      "title": "Open Printing / Research Commonwealth",
+      "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+      "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters lagos arctic gate amazon basin",
+      "searchSnippet": "Seed 1 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through Lagos and Arctic Gate.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000001/manifest.json"
+    },
+    {
+      "seed": 2,
+      "code": "ALT-000002",
+      "title": "Battery Leap / Research Commonwealth",
+      "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+      "searchText": "battery leap dense storage goes mainstream decades early distributed energy research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters arctic gate lagos london",
+      "searchSnippet": "Seed 2 follows a world where dense storage goes mainstream decades early, spreading first through Arctic Gate and Lagos.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000002/manifest.json"
+    },
+    {
+      "seed": 3,
+      "code": "ALT-000003",
+      "title": "Ocean Cities / Research Commonwealth",
+      "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+      "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters amazon basin london sydney shelf",
+      "searchSnippet": "Seed 3 follows a world where desalination ships remake water politics along every coast, spreading first through Amazon Basin and London.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000003/manifest.json"
+    },
+    {
+      "seed": 4,
+      "code": "ALT-000004",
+      "title": "Planetary Watch / Research Commonwealth",
+      "summary": "preparedness culture becomes the dominant organizing logic of this branch.",
+      "searchText": "planetary watch asteroid defense becomes a planetary mission after a sky shock preparedness culture research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters mumbai tokyo bay arctic gate",
+      "searchSnippet": "Seed 4 follows a world where asteroid defense becomes a planetary mission after a sky shock, spreading first through Mumbai and Tokyo Bay.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000004/manifest.json"
+    },
+    {
+      "seed": 5,
+      "code": "ALT-000005",
+      "title": "Monsoon Compute / Research Commonwealth",
+      "summary": "civic computation becomes the dominant organizing logic of this branch.",
+      "searchText": "monsoon compute mesh forecasting networks arrive before consumer social media civic computation research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters sydney shelf cairo tokyo bay",
+      "searchSnippet": "Seed 5 follows a world where mesh forecasting networks arrive before consumer social media, spreading first through Sydney Shelf and Cairo.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000005/manifest.json"
+    },
+    {
+      "seed": 6,
+      "code": "ALT-000006",
+      "title": "Open Printing / Pelagic Union",
+      "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+      "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form cairo sydney shelf mumbai",
+      "searchSnippet": "Seed 6 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through Cairo and Sydney Shelf.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000006/manifest.json"
+    },
+    {
+      "seed": 7,
+      "code": "ALT-000007",
+      "title": "Battery Leap / Pelagic Union",
+      "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+      "searchText": "battery leap dense storage goes mainstream decades early distributed energy pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form tokyo bay mumbai lagos",
+      "searchSnippet": "Seed 7 follows a world where dense storage goes mainstream decades early, spreading first through Tokyo Bay and Mumbai.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000007/manifest.json"
+    },
+    {
+      "seed": 8,
+      "code": "ALT-000008",
+      "title": "Ocean Cities / Pelagic Union",
+      "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+      "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form london amazon basin cairo",
+      "searchSnippet": "Seed 8 follows a world where desalination ships remake water politics along every coast, spreading first through London and Amazon Basin.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000008/manifest.json"
+    },
+    {
+      "seed": 9,
+      "code": "ALT-000009",
+      "title": "Planetary Watch / Pelagic Union",
+      "summary": "preparedness culture becomes the dominant organizing logic of this branch.",
+      "searchText": "planetary watch asteroid defense becomes a planetary mission after a sky shock preparedness culture pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form lagos arctic gate amazon basin",
+      "searchSnippet": "Seed 9 follows a world where asteroid defense becomes a planetary mission after a sky shock, spreading first through Lagos and Arctic Gate.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000009/manifest.json"
+    },
+    {
+      "seed": 10,
+      "code": "ALT-000010",
+      "title": "Monsoon Compute / Pelagic Union",
+      "summary": "civic computation becomes the dominant organizing logic of this branch.",
+      "searchText": "monsoon compute mesh forecasting networks arrive before consumer social media civic computation pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form arctic gate lagos london",
+      "searchSnippet": "Seed 10 follows a world where mesh forecasting networks arrive before consumer social media, spreading first through Arctic Gate and Lagos.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000010/manifest.json"
+    },
+    {
+      "seed": 11,
+      "code": "ALT-000011",
+      "title": "Open Printing / Prepared Planet",
+      "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+      "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity amazon basin london sydney shelf",
+      "searchSnippet": "Seed 11 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through Amazon Basin and London.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000011/manifest.json"
+    },
+    {
+      "seed": 12,
+      "code": "ALT-000012",
+      "title": "Battery Leap / Prepared Planet",
+      "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+      "searchText": "battery leap dense storage goes mainstream decades early distributed energy prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity mumbai tokyo bay arctic gate",
+      "searchSnippet": "Seed 12 follows a world where dense storage goes mainstream decades early, spreading first through Mumbai and Tokyo Bay.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000012/manifest.json"
+    },
+    {
+      "seed": 13,
+      "code": "ALT-000013",
+      "title": "Ocean Cities / Prepared Planet",
+      "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+      "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity sydney shelf cairo tokyo bay",
+      "searchSnippet": "Seed 13 follows a world where desalination ships remake water politics along every coast, spreading first through Sydney Shelf and Cairo.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000013/manifest.json"
+    },
+    {
+      "seed": 14,
+      "code": "ALT-000014",
+      "title": "Planetary Watch / Prepared Planet",
+      "summary": "preparedness culture becomes the dominant organizing logic of this branch.",
+      "searchText": "planetary watch asteroid defense becomes a planetary mission after a sky shock preparedness culture prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity cairo sydney shelf mumbai",
+      "searchSnippet": "Seed 14 follows a world where asteroid defense becomes a planetary mission after a sky shock, spreading first through Cairo and Sydney Shelf.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000014/manifest.json"
+    },
+    {
+      "seed": 15,
+      "code": "ALT-000015",
+      "title": "Monsoon Compute / Prepared Planet",
+      "summary": "civic computation becomes the dominant organizing logic of this branch.",
+      "searchText": "monsoon compute mesh forecasting networks arrive before consumer social media civic computation prepared planet simulations and rehearsals become more trusted than panic politics earth expands into orbit with resilience engineering as a civic identity tokyo bay mumbai lagos",
+      "searchSnippet": "Seed 15 follows a world where mesh forecasting networks arrive before consumer social media, spreading first through Tokyo Bay and Mumbai.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000015/manifest.json"
+    },
+    {
+      "seed": 16,
+      "code": "ALT-000016",
+      "title": "Open Printing / Soft Grid Era",
+      "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+      "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints london amazon basin cairo",
+      "searchSnippet": "Seed 16 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through London and Amazon Basin.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000016/manifest.json"
+    },
+    {
+      "seed": 17,
+      "code": "ALT-000017",
+      "title": "Battery Leap / Soft Grid Era",
+      "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+      "searchText": "battery leap dense storage goes mainstream decades early distributed energy soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints lagos arctic gate amazon basin",
+      "searchSnippet": "Seed 17 follows a world where dense storage goes mainstream decades early, spreading first through Lagos and Arctic Gate.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000017/manifest.json"
+    },
+    {
+      "seed": 18,
+      "code": "ALT-000018",
+      "title": "Ocean Cities / Soft Grid Era",
+      "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+      "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints arctic gate lagos london",
+      "searchSnippet": "Seed 18 follows a world where desalination ships remake water politics along every coast, spreading first through Arctic Gate and Lagos.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000018/manifest.json"
+    },
+    {
+      "seed": 19,
+      "code": "ALT-000019",
+      "title": "Planetary Watch / Soft Grid Era",
+      "summary": "preparedness culture becomes the dominant organizing logic of this branch.",
+      "searchText": "planetary watch asteroid defense becomes a planetary mission after a sky shock preparedness culture soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints amazon basin london sydney shelf",
+      "searchSnippet": "Seed 19 follows a world where asteroid defense becomes a planetary mission after a sky shock, spreading first through Amazon Basin and London.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000019/manifest.json"
+    },
+    {
+      "seed": 20,
+      "code": "ALT-000020",
+      "title": "Monsoon Compute / Soft Grid Era",
+      "summary": "civic computation becomes the dominant organizing logic of this branch.",
+      "searchText": "monsoon compute mesh forecasting networks arrive before consumer social media civic computation soft grid era local abundance rewrites housing, industry, and diplomacy from below decentralized fabrication belts replace many fossil-era chokepoints mumbai tokyo bay arctic gate",
+      "searchSnippet": "Seed 20 follows a world where mesh forecasting networks arrive before consumer social media, spreading first through Mumbai and Tokyo Bay.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000020/manifest.json"
+    },
+    {
+      "seed": 21,
+      "code": "ALT-000021",
+      "title": "Open Printing / Research Commonwealth",
+      "summary": "knowledge acceleration becomes the dominant organizing logic of this branch.",
+      "searchText": "open printing trade-port printing spreads before monarchies can lock it down knowledge acceleration research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters sydney shelf cairo tokyo bay",
+      "searchSnippet": "Seed 21 follows a world where trade-port printing spreads before monarchies can lock it down, spreading first through Sydney Shelf and Cairo.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000021/manifest.json"
+    },
+    {
+      "seed": 22,
+      "code": "ALT-000022",
+      "title": "Battery Leap / Research Commonwealth",
+      "summary": "distributed energy becomes the dominant organizing logic of this branch.",
+      "searchText": "battery leap dense storage goes mainstream decades early distributed energy research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters cairo sydney shelf mumbai",
+      "searchSnippet": "Seed 22 follows a world where dense storage goes mainstream decades early, spreading first through Cairo and Sydney Shelf.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000022/manifest.json"
+    },
+    {
+      "seed": 23,
+      "code": "ALT-000023",
+      "title": "Ocean Cities / Research Commonwealth",
+      "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+      "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters tokyo bay mumbai lagos",
+      "searchSnippet": "Seed 23 follows a world where desalination ships remake water politics along every coast, spreading first through Tokyo Bay and Mumbai.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000023/manifest.json"
+    },
+    {
+      "seed": 24,
+      "code": "ALT-000024",
+      "title": "Planetary Watch / Research Commonwealth",
+      "summary": "preparedness culture becomes the dominant organizing logic of this branch.",
+      "searchText": "planetary watch asteroid defense becomes a planetary mission after a sky shock preparedness culture research commonwealth prestige shifts from scarcity control to openly useful discovery planetary life organizes around public laboratories and restoration charters london amazon basin cairo",
+      "searchSnippet": "Seed 24 follows a world where asteroid defense becomes a planetary mission after a sky shock, spreading first through London and Amazon Basin.",
+      "matchReason": "Dataset catalog",
+      "manifest": "./datasets/universes/ALT-000024/manifest.json"
+    }
+  ]
+}

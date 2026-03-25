@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "Amazon Basin",
+        "mouth": "London"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -58.8,
+            -6.4
+          ],
+          [
+            -31.65,
+            28.55
+          ],
+          [
+            -4.5,
+            51.5
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "London",
+        "mouth": "Sydney Shelf"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.5,
+            51.5
+          ],
+          [
+            73.35,
+            16.05
+          ],
+          [
+            151.2,
+            -31.4
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "Sydney Shelf",
+        "mouth": "Amazon Basin"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            151.2,
+            -31.4
+          ],
+          [
+            46.199999999999996,
+            -12.899999999999999
+          ],
+          [
+            -58.8,
+            -6.4
+          ]
+        ]
+      }
+    }
+  ]
+}

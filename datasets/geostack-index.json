@@ -1,0 +1,754 @@
+{
+  "generatedAt": "2026-03-25T04:07:51.175Z",
+  "datasetClass": "scientific-derivative-v1",
+  "grid": {
+    "width": 96,
+    "height": 48
+  },
+  "universes": [
+    {
+      "code": "ALT-000001",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.769Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000002",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.788Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000003",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.808Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000004",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.826Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000005",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.846Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000006",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.864Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000007",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.882Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000008",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.899Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000009",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.916Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000010",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.934Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000011",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.951Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000012",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.968Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000013",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:50.986Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000014",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.005Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000015",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.021Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000016",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.040Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000017",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.057Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000018",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.074Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000019",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.093Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000020",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.109Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000021",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.126Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000022",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.143Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000023",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.159Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    },
+    {
+      "code": "ALT-000024",
+      "processing": {
+        "datasetClass": "scientific-derivative-v1",
+        "generatedAt": "2026-03-25T04:07:51.175Z",
+        "grid": {
+          "width": 96,
+          "height": 48,
+          "lonStep": 3.7895,
+          "latStep": 3.8298
+        },
+        "provenance": {
+          "terrainBaseline": "imported-real-source",
+          "climateBaseline": "imported-real-source"
+        },
+        "sources": [
+          "synthetic-fallback"
+        ],
+        "products": {
+          "terrainDem": "./processed/terrain/dem-grid.json",
+          "climateFields": "./processed/climate/climate-grid.json",
+          "hydrologyFields": "./processed/hydrology/flow-grid.json",
+          "biomeFields": "./processed/biomes/biome-grid.json",
+          "settlementFields": "./processed/settlement/corridor-grid.json",
+          "riverNetwork": "./processed/hydrology/river-network.json",
+          "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+          "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+          "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+        }
+      }
+    }
+  ]
+}

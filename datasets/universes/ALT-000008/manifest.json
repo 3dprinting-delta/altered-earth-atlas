@@ -1,0 +1,158 @@
+{
+  "seed": 8,
+  "code": "ALT-000008",
+  "title": "Ocean Cities / Pelagic Union",
+  "premise": "Seed 8 follows a world where desalination ships remake water politics along every coast, spreading first through London and Amazon Basin.",
+  "summary": "maritime urbanism becomes the dominant organizing logic of this branch.",
+  "future": "floating districts and reef metropolises become the dominant urban form",
+  "differences": "ports and current routes matter more than old inland power centers. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around maritime urbanism.",
+  "vector": "maritime urbanism",
+  "prompt": "Near-Earth derivative world where desalination ships remake water politics along every coast, reshaping London, Amazon Basin, and Cairo, ending in floating districts and reef metropolises become the dominant urban form.",
+  "physicalModel": {
+    "verticalExaggeration": 1.105,
+    "verticalReferenceHeight": 0,
+    "seaLevelShiftMeters": -44,
+    "climateBiasCelsius": -1.6,
+    "baseColor": "#052743"
+  },
+  "searchText": "ocean cities desalination ships remake water politics along every coast maritime urbanism pelagic union ports and current routes matter more than old inland power centers floating districts and reef metropolises become the dominant urban form london amazon basin cairo",
+  "hotspots": [
+    {
+      "name": "London",
+      "lat": 53.9,
+      "lng": -4.3,
+      "detail": "London is the first region where the new branch stabilizes."
+    },
+    {
+      "name": "Amazon Basin",
+      "lat": -6.2,
+      "lng": -54.2,
+      "detail": "Amazon Basin becomes the large-scale systems hinge of this universe."
+    },
+    {
+      "name": "Cairo",
+      "lat": 30,
+      "lng": 22.8,
+      "detail": "Cairo shows the late-stage consequence of the divergence."
+    }
+  ],
+  "eras": [
+    {
+      "year": 1821,
+      "title": "Pelagic Union Origin",
+      "summary": "In 1821, desalination ships remake water politics along every coast.",
+      "future": "ports and current routes matter more than old inland power centers",
+      "camera": "Global orbit",
+      "altitude": 18000000
+    },
+    {
+      "year": 1861,
+      "title": "Pelagic Union Expansion",
+      "summary": "maritime urbanism reshapes the planet by 1861.",
+      "future": "ports and current routes matter more than old inland power centers",
+      "camera": "Continental sweep",
+      "altitude": 9000000
+    },
+    {
+      "year": 1941,
+      "title": "Pelagic Union Realignment",
+      "summary": "maritime urbanism reshapes the planet by 1941.",
+      "future": "ports and current routes matter more than old inland power centers",
+      "camera": "Regional scan",
+      "altitude": 5000000
+    },
+    {
+      "year": 2081,
+      "title": "Pelagic Union Far Future",
+      "summary": "maritime urbanism reshapes the planet by 2081.",
+      "future": "The branch culminates in floating districts and reef metropolises become the dominant urban form.",
+      "camera": "Lower atmosphere pass",
+      "altitude": 2600000
+    }
+  ],
+  "layers": {
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "description": "Near-Earth derivative color surface.",
+      "template": "./datasets/universes/ALT-000008/layers/surface/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "elevation": {
+      "id": "elevation",
+      "label": "Elevation",
+      "description": "Prepared elevation shading and relief.",
+      "template": "./datasets/universes/ALT-000008/layers/elevation/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "climate": {
+      "id": "climate",
+      "label": "Climate",
+      "description": "Temperature and precipitation bands.",
+      "template": "./datasets/universes/ALT-000008/layers/climate/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "biomes": {
+      "id": "biomes",
+      "label": "Biomes",
+      "description": "Biome classification and ecological zones.",
+      "template": "./datasets/universes/ALT-000008/layers/biomes/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "hydrology": {
+      "id": "hydrology",
+      "label": "Hydrology",
+      "description": "Ocean, river, and watershed structures.",
+      "template": "./datasets/universes/ALT-000008/layers/hydrology/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    },
+    "settlement": {
+      "id": "settlement",
+      "label": "Settlement",
+      "description": "Inferred settlement corridors and city systems.",
+      "template": "./datasets/universes/ALT-000008/layers/settlement/{z}/{x}/{y}.svg",
+      "minimumLevel": 0,
+      "maximumLevel": 0
+    }
+  },
+  "processing": {
+    "datasetClass": "scientific-derivative-v1",
+    "generatedAt": "2026-03-25T04:07:52.085Z",
+    "grid": {
+      "width": 96,
+      "height": 48,
+      "lonStep": 3.7895,
+      "latStep": 3.8298
+    },
+    "provenance": {
+      "terrainBaseline": "synthetic-fallback",
+      "climateBaseline": "synthetic-fallback"
+    },
+    "sources": [
+      "synthetic-fallback"
+    ],
+    "products": {
+      "terrainDem": "./processed/terrain/dem-grid.json",
+      "climateFields": "./processed/climate/climate-grid.json",
+      "hydrologyFields": "./processed/hydrology/flow-grid.json",
+      "biomeFields": "./processed/biomes/biome-grid.json",
+      "settlementFields": "./processed/settlement/corridor-grid.json",
+      "riverNetwork": "./processed/hydrology/river-network.json",
+      "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
+      "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
+      "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
+    },
+    "terrainTiling": {
+      "format": "quantized-mesh-json-v1",
+      "tilingScheme": "geographic",
+      "minZoom": 0,
+      "maxZoom": 3,
+      "tileSize": 32
+    }
+  }
+}

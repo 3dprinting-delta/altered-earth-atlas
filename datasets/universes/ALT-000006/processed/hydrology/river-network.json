@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-1",
+        "source": "Cairo",
+        "mouth": "Sydney Shelf"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31,
+            30
+          ],
+          [
+            86.69999999999999,
+            5.200000000000001
+          ],
+          [
+            142.39999999999998,
+            -31.599999999999998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-2",
+        "source": "Sydney Shelf",
+        "mouth": "Mumbai"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            142.39999999999998,
+            -31.599999999999998
+          ],
+          [
+            105.54999999999998,
+            -1.4999999999999982
+          ],
+          [
+            68.7,
+            16.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "river-3",
+        "source": "Mumbai",
+        "mouth": "Cairo"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            68.7,
+            16.6
+          ],
+          [
+            49.85,
+            29.3
+          ],
+          [
+            31,
+            30
+          ]
+        ]
+      }
+    }
+  ]
+}

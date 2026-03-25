@@ -1,0 +1,21 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024">
+      <defs>
+        <linearGradient id="ocean" x1="0%" x2="100%" y1="0%" y2="100%">
+          <stop offset="0%" stop-color="#183a5e"/>
+          <stop offset="100%" stop-color="#2d6f7f"/>
+        </linearGradient>
+        <radialGradient id="atmo" cx="38%" cy="30%" r="72%">
+          <stop offset="0%" stop-color="#9de8ff" stop-opacity="0.34"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="2048" height="1024" fill="url(#ocean)"/>
+      <rect width="2048" height="1024" fill="url(#atmo)"/>
+      <path d="M327 255C517 142 755 122 925 194C1113 274 1319 212 1531 308C1723 396 1915 466 2105 632L1898 892L96 892Z" fill="#6f9e6c" opacity="0.92"/>
+      <path d="M247 502C403 428 589 414 767 450C929 486 1123 558 1303 612C1475 662 1655 650 1857 612C2035 580 2175 650 2048 708V1024H0Z" fill="#d1b96f" opacity="0.82"/>
+      <path d="M489 138C675 76 933 72 1109 126C1301 184 1525 160 1753 228C1941 284 2119 318 2048 386V476C1882 402 1690 396 1518 378C1304 354 1164 396 952 358C774 326 602 252 434 242C260 232 126 252 0 304V204C88 180 176 162 282 138Z" fill="#f0d59c" opacity="0.7"/>
+      
+      
+    </svg>
+  

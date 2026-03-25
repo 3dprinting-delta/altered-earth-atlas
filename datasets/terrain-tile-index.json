@@ -1,0 +1,272 @@
+{
+  "generatedAt": "2026-03-25T04:07:52.885Z",
+  "format": "quantized-mesh-json-v1",
+  "maxZoom": 3,
+  "tileSize": 32,
+  "universes": [
+    {
+      "code": "ALT-000001",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000002",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000003",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000004",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000005",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000006",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000007",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000008",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000009",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000010",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000011",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000012",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000013",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000014",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000015",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000016",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000017",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000018",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000019",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000020",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000021",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000022",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000023",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    },
+    {
+      "code": "ALT-000024",
+      "terrainTiling": {
+        "format": "quantized-mesh-json-v1",
+        "tilingScheme": "geographic",
+        "minZoom": 0,
+        "maxZoom": 3,
+        "tileSize": 32
+      },
+      "layer": "./processed/terrain/quantized-mesh/layer.json"
+    }
+  ]
+}
