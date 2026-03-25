@@ -27,6 +27,22 @@ The included workflow:
 4. stages a static `_site/` directory
 5. publishes that directory to GitHub Pages
 
+## Publishing to a new personal GitHub repo
+
+Once GitHub CLI is authenticated on the local machine, run:
+
+```powershell
+pwsh ./scripts/publish-github.ps1
+```
+
+That helper will:
+
+1. resolve the authenticated GitHub username
+2. create `altered-earth-atlas` under that personal account
+3. add `origin`
+4. push `main`
+5. print the repo URL and the expected Pages URL
+
 ## Local regeneration
 
 Run the full fallback-friendly pipeline from the repo root:
