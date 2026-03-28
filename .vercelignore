@@ -1,0 +1,10 @@
+.git
+.github
+README.md
+GEOSTACK.md
+scripts
+config
+datasets/universes/*/processed/terrain/debug-heightmap
+datasets/universes/*/processed/terrain/tiles
+datasets/universes/*/processed/history/years
+datasets/universes/*/processed/history/tiles
