@@ -122,16 +122,23 @@
   },
   "processing": {
     "datasetClass": "scientific-derivative-v1",
-    "generatedAt": "2026-03-25T04:07:51.830Z",
+    "generatedAt": "2026-03-28T00:40:01.482Z",
     "grid": {
       "width": 96,
       "height": 48,
       "lonStep": 3.7895,
       "latStep": 3.8298
     },
+    "historyRange": {
+      "startYear": -160000,
+      "endYear": 2081,
+      "startReason": "This branch begins with early humans in coastal migration eras before port-oriented divergence appears.",
+      "authoredStartYear": 1821,
+      "authoredEndYear": 2081
+    },
     "provenance": {
-      "terrainBaseline": "synthetic-fallback",
-      "climateBaseline": "synthetic-fallback"
+      "terrainBaseline": "imported-real-source",
+      "climateBaseline": "imported-real-source"
     },
     "sources": [
       "synthetic-fallback"
@@ -142,17 +149,351 @@
       "hydrologyFields": "./processed/hydrology/flow-grid.json",
       "biomeFields": "./processed/biomes/biome-grid.json",
       "settlementFields": "./processed/settlement/corridor-grid.json",
+      "localScenes": "./processed/settlement/local-scenes.json",
+      "yearlyIndex": "./processed/history/yearly-index.json",
+      "yearlyStateTemplate": "./processed/history/years/{year}.json",
+      "yearlyTileTemplates": {
+        "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+        "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+        "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+      },
       "riverNetwork": "./processed/hydrology/river-network.json",
       "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
       "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
       "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
-    },
-    "terrainTiling": {
-      "format": "quantized-mesh-json-v1",
-      "tilingScheme": "geographic",
-      "minZoom": 0,
-      "maxZoom": 3,
-      "tileSize": 32
     }
+  },
+  "visualProfile": {
+    "vector": "maritime urbanism",
+    "generatedFromPrompt": "Near-Earth derivative world where desalination ships remake water politics along every coast, reshaping Amazon Basin, London, and Sydney Shelf, ending in planetary life organizes around public laboratories and restoration charters.",
+    "palette": {
+      "globeBase": "#0b1f38",
+      "atmosphere": "#81daff",
+      "water": "#46bcff",
+      "vegetation": "#7bcf9f",
+      "settlement": "#ffdca0"
+    },
+    "eraStates": [
+      {
+        "year": 1821,
+        "globe": {
+          "baseColor": "#193550",
+          "atmosphereTint": "#90deff",
+          "fogTint": "#6cd0ff",
+          "hueShift": -0.032,
+          "saturationShift": 0.14,
+          "brightnessShift": 0.04,
+          "fogDensity": 0.00019,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.28,
+              "gamma": 0.95,
+              "hue": -0.02
+            },
+            "elevation": {
+              "alpha": 0.28,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.38,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.28,
+              "gamma": 1,
+              "hue": -0.008
+            },
+            "biomes": {
+              "alpha": 0.24,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.18,
+              "gamma": 1,
+              "hue": -0.006
+            },
+            "hydrology": {
+              "alpha": 0.34,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.18,
+              "gamma": 1,
+              "hue": -0.03
+            },
+            "settlement": {
+              "alpha": 0.36,
+              "brightness": 1.08,
+              "contrast": 1.12,
+              "saturation": 1.12,
+              "gamma": 0.95,
+              "hue": -0.009
+            }
+          }
+        },
+        "local": {
+          "accent": "#90daf4",
+          "road": "#9dcbe2",
+          "hub": "#ffe2af",
+          "facade": "#95c9e8",
+          "roof": "#d9f4ff",
+          "parcel": "#365b7d",
+          "plaza": "#f2e7d1",
+          "water": "#5bc4ff",
+          "greenery": "#7bd0a7",
+          "transit": "#8ce2f9",
+          "landmark": "#ffe5ab",
+          "glow": 0.2,
+          "roadGlow": 0.16,
+          "buildingAlpha": 0.62,
+          "sceneMood": "By 1821, the branch is visibly reorganizing streets, blocks, and civic space around maritime urbanism.",
+          "infrastructureMix": 0.16
+        }
+      },
+      {
+        "year": 1861,
+        "globe": {
+          "baseColor": "#22435e",
+          "atmosphereTint": "#93dfff",
+          "fogTint": "#6cd0ff",
+          "hueShift": -0.022,
+          "saturationShift": 0.167,
+          "brightnessShift": 0.057,
+          "fogDensity": 0.000173,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.067,
+              "contrast": 1.16,
+              "saturation": 1.34,
+              "gamma": 0.977,
+              "hue": -0.013
+            },
+            "elevation": {
+              "alpha": 0.307,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.32,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.22,
+              "gamma": 1,
+              "hue": -0.008
+            },
+            "biomes": {
+              "alpha": 0.28,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.227,
+              "gamma": 1,
+              "hue": -0.006
+            },
+            "hydrology": {
+              "alpha": 0.393,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.213,
+              "gamma": 1,
+              "hue": -0.03
+            },
+            "settlement": {
+              "alpha": 0.44,
+              "brightness": 1.12,
+              "contrast": 1.167,
+              "saturation": 1.193,
+              "gamma": 0.977,
+              "hue": -0.009
+            }
+          }
+        },
+        "local": {
+          "accent": "#97daef",
+          "road": "#a0cbe0",
+          "hub": "#ffe3b2",
+          "facade": "#94cae9",
+          "roof": "#dbf5ff",
+          "parcel": "#3b6082",
+          "plaza": "#f3e6cf",
+          "water": "#60c6ff",
+          "greenery": "#7bd0a7",
+          "transit": "#91e3f9",
+          "landmark": "#ffe6ae",
+          "glow": 0.22666666666666668,
+          "roadGlow": 0.2,
+          "buildingAlpha": 0.66,
+          "sceneMood": "By 1861, the branch is visibly reorganizing streets, blocks, and civic space around maritime urbanism.",
+          "infrastructureMix": 0.267
+        }
+      },
+      {
+        "year": 1941,
+        "globe": {
+          "baseColor": "#2a516d",
+          "atmosphereTint": "#97e0ff",
+          "fogTint": "#6cd0ff",
+          "hueShift": -0.012,
+          "saturationShift": 0.193,
+          "brightnessShift": 0.073,
+          "fogDensity": 0.000157,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.093,
+              "contrast": 1.2,
+              "saturation": 1.4,
+              "gamma": 1.003,
+              "hue": -0.007
+            },
+            "elevation": {
+              "alpha": 0.333,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.26,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.16,
+              "gamma": 1,
+              "hue": -0.008
+            },
+            "biomes": {
+              "alpha": 0.32,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.273,
+              "gamma": 1,
+              "hue": -0.006
+            },
+            "hydrology": {
+              "alpha": 0.447,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.247,
+              "gamma": 1,
+              "hue": -0.03
+            },
+            "settlement": {
+              "alpha": 0.52,
+              "brightness": 1.16,
+              "contrast": 1.213,
+              "saturation": 1.267,
+              "gamma": 1.003,
+              "hue": -0.009
+            }
+          }
+        },
+        "local": {
+          "accent": "#9edae9",
+          "road": "#a3ccde",
+          "hub": "#ffe4b6",
+          "facade": "#93caea",
+          "roof": "#def5ff",
+          "parcel": "#3f6587",
+          "plaza": "#f3e6ce",
+          "water": "#64c7ff",
+          "greenery": "#7cd1b0",
+          "transit": "#96e5f9",
+          "landmark": "#ffe7b1",
+          "glow": 0.34,
+          "roadGlow": 0.24,
+          "buildingAlpha": 0.7,
+          "sceneMood": "By 1941, the branch has fully reorganized its cities around maritime urbanism.",
+          "infrastructureMix": 0.373
+        }
+      },
+      {
+        "year": 2081,
+        "globe": {
+          "baseColor": "#335f7c",
+          "atmosphereTint": "#9ae1ff",
+          "fogTint": "#6cd0ff",
+          "hueShift": -0.002,
+          "saturationShift": 0.22,
+          "brightnessShift": 0.09,
+          "fogDensity": 0.00014,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.12,
+              "contrast": 1.24,
+              "saturation": 1.46,
+              "gamma": 1.03,
+              "hue": 0
+            },
+            "elevation": {
+              "alpha": 0.36,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.2,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.1,
+              "gamma": 1,
+              "hue": -0.008
+            },
+            "biomes": {
+              "alpha": 0.36,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.32,
+              "gamma": 1,
+              "hue": -0.006
+            },
+            "hydrology": {
+              "alpha": 0.5,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.28,
+              "gamma": 1,
+              "hue": -0.03
+            },
+            "settlement": {
+              "alpha": 0.6,
+              "brightness": 1.2,
+              "contrast": 1.26,
+              "saturation": 1.34,
+              "gamma": 1.03,
+              "hue": -0.009
+            }
+          }
+        },
+        "local": {
+          "accent": "#a4dbe4",
+          "road": "#a6ccdc",
+          "hub": "#ffe5b9",
+          "facade": "#93cbeb",
+          "roof": "#e0f6ff",
+          "parcel": "#446a8c",
+          "plaza": "#f4e6cc",
+          "water": "#68c9ff",
+          "greenery": "#7cd1b0",
+          "transit": "#9be6fa",
+          "landmark": "#ffe8b4",
+          "glow": 0.34,
+          "roadGlow": 0.28,
+          "buildingAlpha": 0.74,
+          "sceneMood": "By 2081, the branch has fully reorganized its cities around maritime urbanism.",
+          "infrastructureMix": 0.48
+        }
+      }
+    ]
   }
 }

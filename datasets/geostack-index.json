@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-03-25T04:07:51.175Z",
+  "generatedAt": "2026-03-28T05:32:47.054Z",
   "datasetClass": "scientific-derivative-v1",
   "grid": {
     "width": 96,
@@ -10,12 +10,19 @@
       "code": "ALT-000001",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.769Z",
+        "generatedAt": "2026-03-28T00:13:43.884Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -220000,
+          "endYear": 1699,
+          "startReason": "This branch begins with anatomically early humans and preserves a long prehistory before institutional divergence.",
+          "authoredStartYear": 1439,
+          "authoredEndYear": 1699
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -30,6 +37,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -41,12 +56,19 @@
       "code": "ALT-000002",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.788Z",
+        "generatedAt": "2026-03-28T00:26:31.193Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -180000,
+          "endYear": 2176,
+          "startReason": "This branch uses an early-human baseline but reaches complex settlement later through energy-system divergence.",
+          "authoredStartYear": 1916,
+          "authoredEndYear": 2176
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -61,6 +83,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -72,12 +102,19 @@
       "code": "ALT-000003",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.808Z",
+        "generatedAt": "2026-03-28T00:40:01.482Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -160000,
+          "endYear": 2081,
+          "startReason": "This branch begins with early humans in coastal migration eras before port-oriented divergence appears.",
+          "authoredStartYear": 1821,
+          "authoredEndYear": 2081
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -92,6 +129,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -103,12 +148,19 @@
       "code": "ALT-000004",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.826Z",
+        "generatedAt": "2026-03-28T00:50:51.094Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -140000,
+          "endYear": 2168,
+          "startReason": "This branch begins in early human survival eras and later diverges through coordinated resilience culture.",
+          "authoredStartYear": 1908,
+          "authoredEndYear": 2168
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -123,6 +175,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -134,12 +194,19 @@
       "code": "ALT-000005",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.846Z",
+        "generatedAt": "2026-03-28T01:07:54.127Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -200000,
+          "endYear": 2248,
+          "startReason": "This branch starts with early humans and allows branch logic to accelerate social coordination much later.",
+          "authoredStartYear": 1988,
+          "authoredEndYear": 2248
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -154,6 +221,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -165,12 +240,19 @@
       "code": "ALT-000006",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.864Z",
+        "generatedAt": "2026-03-28T01:25:57.202Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -220000,
+          "endYear": 1699,
+          "startReason": "This branch begins with anatomically early humans and preserves a long prehistory before institutional divergence.",
+          "authoredStartYear": 1439,
+          "authoredEndYear": 1699
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -185,6 +267,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -196,12 +286,19 @@
       "code": "ALT-000007",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.882Z",
+        "generatedAt": "2026-03-28T01:39:56.824Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -180000,
+          "endYear": 2176,
+          "startReason": "This branch uses an early-human baseline but reaches complex settlement later through energy-system divergence.",
+          "authoredStartYear": 1916,
+          "authoredEndYear": 2176
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -216,6 +313,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -227,12 +332,19 @@
       "code": "ALT-000008",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.899Z",
+        "generatedAt": "2026-03-28T01:52:34.008Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -160000,
+          "endYear": 2081,
+          "startReason": "This branch begins with early humans in coastal migration eras before port-oriented divergence appears.",
+          "authoredStartYear": 1821,
+          "authoredEndYear": 2081
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -247,6 +359,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -258,12 +378,19 @@
       "code": "ALT-000009",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.916Z",
+        "generatedAt": "2026-03-28T02:04:16.300Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -140000,
+          "endYear": 2168,
+          "startReason": "This branch begins in early human survival eras and later diverges through coordinated resilience culture.",
+          "authoredStartYear": 1908,
+          "authoredEndYear": 2168
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -278,6 +405,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -289,12 +424,19 @@
       "code": "ALT-000010",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.934Z",
+        "generatedAt": "2026-03-28T02:21:30.601Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -200000,
+          "endYear": 2248,
+          "startReason": "This branch starts with early humans and allows branch logic to accelerate social coordination much later.",
+          "authoredStartYear": 1988,
+          "authoredEndYear": 2248
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -309,6 +451,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -320,12 +470,19 @@
       "code": "ALT-000011",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.951Z",
+        "generatedAt": "2026-03-28T02:40:25.739Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -220000,
+          "endYear": 1699,
+          "startReason": "This branch begins with anatomically early humans and preserves a long prehistory before institutional divergence.",
+          "authoredStartYear": 1439,
+          "authoredEndYear": 1699
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -340,6 +497,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -351,12 +516,19 @@
       "code": "ALT-000012",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.968Z",
+        "generatedAt": "2026-03-28T02:57:43.167Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -180000,
+          "endYear": 2176,
+          "startReason": "This branch uses an early-human baseline but reaches complex settlement later through energy-system divergence.",
+          "authoredStartYear": 1916,
+          "authoredEndYear": 2176
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -371,6 +543,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -382,12 +562,19 @@
       "code": "ALT-000013",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:50.986Z",
+        "generatedAt": "2026-03-28T03:10:06.501Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -160000,
+          "endYear": 2081,
+          "startReason": "This branch begins with early humans in coastal migration eras before port-oriented divergence appears.",
+          "authoredStartYear": 1821,
+          "authoredEndYear": 2081
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -402,6 +589,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -413,12 +608,19 @@
       "code": "ALT-000014",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.005Z",
+        "generatedAt": "2026-03-28T03:20:26.193Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -140000,
+          "endYear": 2168,
+          "startReason": "This branch begins in early human survival eras and later diverges through coordinated resilience culture.",
+          "authoredStartYear": 1908,
+          "authoredEndYear": 2168
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -433,6 +635,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -444,12 +654,19 @@
       "code": "ALT-000015",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.021Z",
+        "generatedAt": "2026-03-28T03:35:25.862Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -200000,
+          "endYear": 2248,
+          "startReason": "This branch starts with early humans and allows branch logic to accelerate social coordination much later.",
+          "authoredStartYear": 1988,
+          "authoredEndYear": 2248
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -464,6 +681,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -475,12 +700,19 @@
       "code": "ALT-000016",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.040Z",
+        "generatedAt": "2026-03-28T03:51:14.458Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -220000,
+          "endYear": 1699,
+          "startReason": "This branch begins with anatomically early humans and preserves a long prehistory before institutional divergence.",
+          "authoredStartYear": 1439,
+          "authoredEndYear": 1699
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -495,6 +727,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -506,12 +746,19 @@
       "code": "ALT-000017",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.057Z",
+        "generatedAt": "2026-03-28T04:04:00.853Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -180000,
+          "endYear": 2176,
+          "startReason": "This branch uses an early-human baseline but reaches complex settlement later through energy-system divergence.",
+          "authoredStartYear": 1916,
+          "authoredEndYear": 2176
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -526,6 +773,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -537,12 +792,19 @@
       "code": "ALT-000018",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.074Z",
+        "generatedAt": "2026-03-28T04:15:01.233Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -160000,
+          "endYear": 2081,
+          "startReason": "This branch begins with early humans in coastal migration eras before port-oriented divergence appears.",
+          "authoredStartYear": 1821,
+          "authoredEndYear": 2081
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -557,6 +819,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -568,12 +838,19 @@
       "code": "ALT-000019",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.093Z",
+        "generatedAt": "2026-03-28T04:24:44.510Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -140000,
+          "endYear": 2168,
+          "startReason": "This branch begins in early human survival eras and later diverges through coordinated resilience culture.",
+          "authoredStartYear": 1908,
+          "authoredEndYear": 2168
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -588,6 +865,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -599,12 +884,19 @@
       "code": "ALT-000020",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.109Z",
+        "generatedAt": "2026-03-28T04:38:47.372Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -200000,
+          "endYear": 2248,
+          "startReason": "This branch starts with early humans and allows branch logic to accelerate social coordination much later.",
+          "authoredStartYear": 1988,
+          "authoredEndYear": 2248
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -619,6 +911,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -630,12 +930,19 @@
       "code": "ALT-000021",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.126Z",
+        "generatedAt": "2026-03-28T05:03:53.102Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -220000,
+          "endYear": 1699,
+          "startReason": "This branch begins with anatomically early humans and preserves a long prehistory before institutional divergence.",
+          "authoredStartYear": 1439,
+          "authoredEndYear": 1699
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -650,6 +957,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -661,12 +976,19 @@
       "code": "ALT-000022",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.143Z",
+        "generatedAt": "2026-03-28T05:14:42.813Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -180000,
+          "endYear": 2176,
+          "startReason": "This branch uses an early-human baseline but reaches complex settlement later through energy-system divergence.",
+          "authoredStartYear": 1916,
+          "authoredEndYear": 2176
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -681,6 +1003,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -692,12 +1022,19 @@
       "code": "ALT-000023",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.159Z",
+        "generatedAt": "2026-03-28T05:24:18.525Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -160000,
+          "endYear": 2081,
+          "startReason": "This branch begins with early humans in coastal migration eras before port-oriented divergence appears.",
+          "authoredStartYear": 1821,
+          "authoredEndYear": 2081
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -712,6 +1049,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
@@ -723,12 +1068,19 @@
       "code": "ALT-000024",
       "processing": {
         "datasetClass": "scientific-derivative-v1",
-        "generatedAt": "2026-03-25T04:07:51.175Z",
+        "generatedAt": "2026-03-28T05:32:47.053Z",
         "grid": {
           "width": 96,
           "height": 48,
           "lonStep": 3.7895,
           "latStep": 3.8298
+        },
+        "historyRange": {
+          "startYear": -140000,
+          "endYear": 2168,
+          "startReason": "This branch begins in early human survival eras and later diverges through coordinated resilience culture.",
+          "authoredStartYear": 1908,
+          "authoredEndYear": 2168
         },
         "provenance": {
           "terrainBaseline": "imported-real-source",
@@ -743,6 +1095,14 @@
           "hydrologyFields": "./processed/hydrology/flow-grid.json",
           "biomeFields": "./processed/biomes/biome-grid.json",
           "settlementFields": "./processed/settlement/corridor-grid.json",
+          "localScenes": "./processed/settlement/local-scenes.json",
+          "yearlyIndex": "./processed/history/yearly-index.json",
+          "yearlyStateTemplate": "./processed/history/years/{year}.json",
+          "yearlyTileTemplates": {
+            "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+            "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+            "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+          },
           "riverNetwork": "./processed/hydrology/river-network.json",
           "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
           "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",

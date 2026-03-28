@@ -43,6 +43,31 @@ That helper will:
 4. push `main`
 5. print the repo URL and the expected Pages URL
 
+## Vercel production releases
+
+The standalone Vercel project for this site is `altered-earth-atlas-new`.
+
+Use the Vercel release helper from the repo root:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\release-vercel.ps1
+```
+
+This helper is intentionally multi-alias and health-aware:
+
+1. confirms project `ssoProtection` is cleared
+2. deploys with `vercel deploy --prod --yes --archive=tgz`
+3. keeps both `https://altered-earth-atlas-new.vercel.app` and `https://altered-earth-atlas-public.vercel.app` pointed at the current production deployment
+4. verifies the deployment host plus both public aliases
+5. retries the primary alias once if it is blocked while the deployment host is healthy
+6. verifies deep assets with authenticated `vercel curl` against the deployment URL
+7. checks recent firewall events for active Vercel `system-action: deny` windows
+8. writes `.vercel/release-health.json` with the last-known host health and shareable URL
+
+Share the healthiest public alias that the helper reports. Treat raw deployment URLs as operational/debug links until the helper reports that no active deny window is present.
+
+See [VERCEL_RELEASE.md](./VERCEL_RELEASE.md) for the full runbook.
+
 ## Local regeneration
 
 Run the full fallback-friendly pipeline from the repo root:

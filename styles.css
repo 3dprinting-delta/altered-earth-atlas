@@ -398,6 +398,10 @@ input {
   margin-top: 6px;
 }
 
+#street-view-button {
+  width: 100%;
+}
+
 @media (max-width: 1180px) {
   .hero,
   .control-bar,

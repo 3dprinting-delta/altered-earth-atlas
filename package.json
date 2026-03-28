@@ -8,6 +8,7 @@
     "generate:geostack": "node scripts/build-geostack.js",
     "generate:terrain-tiles": "node scripts/build-terrain-tiles.js",
     "import:real-sources": "node scripts/import-real-sources.js",
-    "generate:all": "node scripts/generate-datasets.js && node scripts/build-geostack.js && node scripts/build-terrain-tiles.js"
+    "generate:all": "node scripts/generate-datasets.js && node scripts/build-geostack.js && node scripts/build-terrain-tiles.js",
+    "release:vercel": "powershell -ExecutionPolicy Bypass -File .\\scripts\\release-vercel.ps1"
   }
 }

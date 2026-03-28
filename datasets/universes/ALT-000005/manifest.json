@@ -122,16 +122,23 @@
   },
   "processing": {
     "datasetClass": "scientific-derivative-v1",
-    "generatedAt": "2026-03-25T04:07:51.933Z",
+    "generatedAt": "2026-03-28T01:07:54.127Z",
     "grid": {
       "width": 96,
       "height": 48,
       "lonStep": 3.7895,
       "latStep": 3.8298
     },
+    "historyRange": {
+      "startYear": -200000,
+      "endYear": 2248,
+      "startReason": "This branch starts with early humans and allows branch logic to accelerate social coordination much later.",
+      "authoredStartYear": 1988,
+      "authoredEndYear": 2248
+    },
     "provenance": {
-      "terrainBaseline": "synthetic-fallback",
-      "climateBaseline": "synthetic-fallback"
+      "terrainBaseline": "imported-real-source",
+      "climateBaseline": "imported-real-source"
     },
     "sources": [
       "synthetic-fallback"
@@ -142,17 +149,351 @@
       "hydrologyFields": "./processed/hydrology/flow-grid.json",
       "biomeFields": "./processed/biomes/biome-grid.json",
       "settlementFields": "./processed/settlement/corridor-grid.json",
+      "localScenes": "./processed/settlement/local-scenes.json",
+      "yearlyIndex": "./processed/history/yearly-index.json",
+      "yearlyStateTemplate": "./processed/history/years/{year}.json",
+      "yearlyTileTemplates": {
+        "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+        "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+        "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+      },
       "riverNetwork": "./processed/hydrology/river-network.json",
       "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
       "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
       "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
-    },
-    "terrainTiling": {
-      "format": "quantized-mesh-json-v1",
-      "tilingScheme": "geographic",
-      "minZoom": 0,
-      "maxZoom": 3,
-      "tileSize": 32
     }
+  },
+  "visualProfile": {
+    "vector": "civic computation",
+    "generatedFromPrompt": "Near-Earth derivative world where mesh forecasting networks arrive before consumer social media, reshaping Sydney Shelf, Cairo, and Tokyo Bay, ending in planetary life organizes around public laboratories and restoration charters.",
+    "palette": {
+      "globeBase": "#121d38",
+      "atmosphere": "#a8c7ff",
+      "water": "#69afff",
+      "vegetation": "#7fcaa8",
+      "settlement": "#dff7ff"
+    },
+    "eraStates": [
+      {
+        "year": 1988,
+        "globe": {
+          "baseColor": "#243150",
+          "atmosphereTint": "#b2ceff",
+          "fogTint": "#92bfff",
+          "hueShift": -0.052,
+          "saturationShift": 0.09,
+          "brightnessShift": 0.01,
+          "fogDensity": 0.00016,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.23,
+              "gamma": 0.95,
+              "hue": -0.04
+            },
+            "elevation": {
+              "alpha": 0.28,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.38,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.28,
+              "gamma": 1,
+              "hue": -0.016
+            },
+            "biomes": {
+              "alpha": 0.24,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.18,
+              "gamma": 1,
+              "hue": -0.012
+            },
+            "hydrology": {
+              "alpha": 0.34,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.18,
+              "gamma": 1,
+              "hue": -0.05
+            },
+            "settlement": {
+              "alpha": 0.36,
+              "brightness": 1.08,
+              "contrast": 1.12,
+              "saturation": 1.12,
+              "gamma": 0.95,
+              "hue": -0.018
+            }
+          }
+        },
+        "local": {
+          "accent": "#afcdff",
+          "road": "#adc1ff",
+          "hub": "#e4f8ff",
+          "facade": "#a9bcff",
+          "roof": "#e3edff",
+          "parcel": "#445481",
+          "plaza": "#dbe6f9",
+          "water": "#7ab9ff",
+          "greenery": "#82caaf",
+          "transit": "#98cdff",
+          "landmark": "#edf9ff",
+          "glow": 0.2,
+          "roadGlow": 0.16,
+          "buildingAlpha": 0.62,
+          "sceneMood": "By 1988, the branch is visibly reorganizing streets, blocks, and civic space around civic computation.",
+          "infrastructureMix": 0.16
+        }
+      },
+      {
+        "year": 2028,
+        "globe": {
+          "baseColor": "#2f3e5e",
+          "atmosphereTint": "#b5cfff",
+          "fogTint": "#92bfff",
+          "hueShift": -0.042,
+          "saturationShift": 0.117,
+          "brightnessShift": 0.027,
+          "fogDensity": 0.000143,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.067,
+              "contrast": 1.16,
+              "saturation": 1.29,
+              "gamma": 0.977,
+              "hue": -0.033
+            },
+            "elevation": {
+              "alpha": 0.307,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.32,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.22,
+              "gamma": 1,
+              "hue": -0.016
+            },
+            "biomes": {
+              "alpha": 0.28,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.227,
+              "gamma": 1,
+              "hue": -0.012
+            },
+            "hydrology": {
+              "alpha": 0.393,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.213,
+              "gamma": 1,
+              "hue": -0.05
+            },
+            "settlement": {
+              "alpha": 0.44,
+              "brightness": 1.12,
+              "contrast": 1.167,
+              "saturation": 1.193,
+              "gamma": 0.977,
+              "hue": -0.018
+            }
+          }
+        },
+        "local": {
+          "accent": "#b2cfff",
+          "road": "#afc2ff",
+          "hub": "#e5f9ff",
+          "facade": "#a9bcff",
+          "roof": "#e5eeff",
+          "parcel": "#485987",
+          "plaza": "#dce6f9",
+          "water": "#7dbbff",
+          "greenery": "#82caaf",
+          "transit": "#9ccfff",
+          "landmark": "#edf9ff",
+          "glow": 0.22666666666666668,
+          "roadGlow": 0.2,
+          "buildingAlpha": 0.66,
+          "sceneMood": "By 2028, the branch is visibly reorganizing streets, blocks, and civic space around civic computation.",
+          "infrastructureMix": 0.267
+        }
+      },
+      {
+        "year": 2108,
+        "globe": {
+          "baseColor": "#3a4a6d",
+          "atmosphereTint": "#b7d1ff",
+          "fogTint": "#92bfff",
+          "hueShift": -0.032,
+          "saturationShift": 0.143,
+          "brightnessShift": 0.043,
+          "fogDensity": 0.000127,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.093,
+              "contrast": 1.2,
+              "saturation": 1.35,
+              "gamma": 1.003,
+              "hue": -0.027
+            },
+            "elevation": {
+              "alpha": 0.333,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.26,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.16,
+              "gamma": 1,
+              "hue": -0.016
+            },
+            "biomes": {
+              "alpha": 0.32,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.273,
+              "gamma": 1,
+              "hue": -0.012
+            },
+            "hydrology": {
+              "alpha": 0.447,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.247,
+              "gamma": 1,
+              "hue": -0.05
+            },
+            "settlement": {
+              "alpha": 0.52,
+              "brightness": 1.16,
+              "contrast": 1.213,
+              "saturation": 1.267,
+              "gamma": 1.003,
+              "hue": -0.018
+            }
+          }
+        },
+        "local": {
+          "accent": "#b4d2ff",
+          "road": "#b0c4ff",
+          "hub": "#e6f9ff",
+          "facade": "#a9bdff",
+          "roof": "#e7efff",
+          "parcel": "#4d5e8d",
+          "plaza": "#dce7f9",
+          "water": "#80bdff",
+          "greenery": "#86c9b8",
+          "transit": "#a1d1ff",
+          "landmark": "#eef9ff",
+          "glow": 0.34,
+          "roadGlow": 0.24,
+          "buildingAlpha": 0.7,
+          "sceneMood": "By 2108, the branch has fully reorganized its cities around civic computation.",
+          "infrastructureMix": 0.373
+        }
+      },
+      {
+        "year": 2248,
+        "globe": {
+          "baseColor": "#45577c",
+          "atmosphereTint": "#b9d2ff",
+          "fogTint": "#92bfff",
+          "hueShift": -0.022,
+          "saturationShift": 0.17,
+          "brightnessShift": 0.06,
+          "fogDensity": 0.00011,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.12,
+              "contrast": 1.24,
+              "saturation": 1.41,
+              "gamma": 1.03,
+              "hue": -0.02
+            },
+            "elevation": {
+              "alpha": 0.36,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.2,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.1,
+              "gamma": 1,
+              "hue": -0.016
+            },
+            "biomes": {
+              "alpha": 0.36,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.32,
+              "gamma": 1,
+              "hue": -0.012
+            },
+            "hydrology": {
+              "alpha": 0.5,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.28,
+              "gamma": 1,
+              "hue": -0.05
+            },
+            "settlement": {
+              "alpha": 0.6,
+              "brightness": 1.2,
+              "contrast": 1.26,
+              "saturation": 1.34,
+              "gamma": 1.03,
+              "hue": -0.018
+            }
+          }
+        },
+        "local": {
+          "accent": "#b7d4ff",
+          "road": "#b2c5ff",
+          "hub": "#e7f9ff",
+          "facade": "#a9bdff",
+          "roof": "#e8f0ff",
+          "parcel": "#526293",
+          "plaza": "#dce7f9",
+          "water": "#83beff",
+          "greenery": "#86c9b8",
+          "transit": "#a5d3ff",
+          "landmark": "#eff9ff",
+          "glow": 0.34,
+          "roadGlow": 0.28,
+          "buildingAlpha": 0.74,
+          "sceneMood": "By 2248, the branch has fully reorganized its cities around civic computation.",
+          "infrastructureMix": 0.48
+        }
+      }
+    ]
   }
 }

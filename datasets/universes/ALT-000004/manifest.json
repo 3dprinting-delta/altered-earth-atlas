@@ -122,16 +122,23 @@
   },
   "processing": {
     "datasetClass": "scientific-derivative-v1",
-    "generatedAt": "2026-03-25T04:07:51.883Z",
+    "generatedAt": "2026-03-28T00:50:51.094Z",
     "grid": {
       "width": 96,
       "height": 48,
       "lonStep": 3.7895,
       "latStep": 3.8298
     },
+    "historyRange": {
+      "startYear": -140000,
+      "endYear": 2168,
+      "startReason": "This branch begins in early human survival eras and later diverges through coordinated resilience culture.",
+      "authoredStartYear": 1908,
+      "authoredEndYear": 2168
+    },
     "provenance": {
-      "terrainBaseline": "synthetic-fallback",
-      "climateBaseline": "synthetic-fallback"
+      "terrainBaseline": "imported-real-source",
+      "climateBaseline": "imported-real-source"
     },
     "sources": [
       "synthetic-fallback"
@@ -142,17 +149,351 @@
       "hydrologyFields": "./processed/hydrology/flow-grid.json",
       "biomeFields": "./processed/biomes/biome-grid.json",
       "settlementFields": "./processed/settlement/corridor-grid.json",
+      "localScenes": "./processed/settlement/local-scenes.json",
+      "yearlyIndex": "./processed/history/yearly-index.json",
+      "yearlyStateTemplate": "./processed/history/years/{year}.json",
+      "yearlyTileTemplates": {
+        "surface": "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
+        "climate": "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
+        "settlement": "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
+      },
       "riverNetwork": "./processed/hydrology/river-network.json",
       "terrainQuantizedMeshLayer": "./processed/terrain/quantized-mesh/layer.json",
       "terrainQuantizedMeshTiles": "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",
       "terrainDebugHeightTiles": "./processed/terrain/debug-heightmap/{z}/{x}/{y}.json"
-    },
-    "terrainTiling": {
-      "format": "quantized-mesh-json-v1",
-      "tilingScheme": "geographic",
-      "minZoom": 0,
-      "maxZoom": 3,
-      "tileSize": 32
     }
+  },
+  "visualProfile": {
+    "vector": "preparedness culture",
+    "generatedFromPrompt": "Near-Earth derivative world where asteroid defense becomes a planetary mission after a sky shock, reshaping Mumbai, Tokyo Bay, and Arctic Gate, ending in planetary life organizes around public laboratories and restoration charters.",
+    "palette": {
+      "globeBase": "#2a1a0f",
+      "atmosphere": "#ffd28e",
+      "water": "#7abcf6",
+      "vegetation": "#89bb6d",
+      "settlement": "#fff2c4"
+    },
+    "eraStates": [
+      {
+        "year": 1908,
+        "globe": {
+          "baseColor": "#44301e",
+          "atmosphereTint": "#ffd79c",
+          "fogTint": "#d0cab2",
+          "hueShift": 0.018,
+          "saturationShift": 0.04,
+          "brightnessShift": -0.01,
+          "fogDensity": 0.00018,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.18,
+              "gamma": 0.95,
+              "hue": 0.03
+            },
+            "elevation": {
+              "alpha": 0.28,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.38,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.28,
+              "gamma": 1,
+              "hue": 0.012
+            },
+            "biomes": {
+              "alpha": 0.24,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.18,
+              "gamma": 1,
+              "hue": 0.009
+            },
+            "hydrology": {
+              "alpha": 0.34,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.18,
+              "gamma": 1,
+              "hue": 0.02
+            },
+            "settlement": {
+              "alpha": 0.36,
+              "brightness": 1.08,
+              "contrast": 1.12,
+              "saturation": 1.12,
+              "gamma": 0.95,
+              "hue": 0.013
+            }
+          }
+        },
+        "local": {
+          "accent": "#ffd694",
+          "road": "#dcc291",
+          "hub": "#fff4cd",
+          "facade": "#d9be8d",
+          "roof": "#f7e2c1",
+          "parcel": "#6e573d",
+          "plaza": "#e9dabb",
+          "water": "#88c4f7",
+          "greenery": "#92bd70",
+          "transit": "#ffda95",
+          "landmark": "#ffe8ba",
+          "glow": 0.2,
+          "roadGlow": 0.16,
+          "buildingAlpha": 0.62,
+          "sceneMood": "By 1908, the branch is visibly reorganizing streets, blocks, and civic space around preparedness culture.",
+          "infrastructureMix": 0.16
+        }
+      },
+      {
+        "year": 1948,
+        "globe": {
+          "baseColor": "#533e28",
+          "atmosphereTint": "#ffd99f",
+          "fogTint": "#d0cab2",
+          "hueShift": 0.028,
+          "saturationShift": 0.067,
+          "brightnessShift": 0.007,
+          "fogDensity": 0.000163,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.067,
+              "contrast": 1.16,
+              "saturation": 1.24,
+              "gamma": 0.977,
+              "hue": 0.037
+            },
+            "elevation": {
+              "alpha": 0.307,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.32,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.22,
+              "gamma": 1,
+              "hue": 0.012
+            },
+            "biomes": {
+              "alpha": 0.28,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.227,
+              "gamma": 1,
+              "hue": 0.009
+            },
+            "hydrology": {
+              "alpha": 0.393,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.213,
+              "gamma": 1,
+              "hue": 0.02
+            },
+            "settlement": {
+              "alpha": 0.44,
+              "brightness": 1.12,
+              "contrast": 1.167,
+              "saturation": 1.193,
+              "gamma": 0.977,
+              "hue": 0.013
+            }
+          }
+        },
+        "local": {
+          "accent": "#ffd897",
+          "road": "#ddc493",
+          "hub": "#fff5cf",
+          "facade": "#dbbf8d",
+          "roof": "#f7e4c5",
+          "parcel": "#735c41",
+          "plaza": "#e9dabb",
+          "water": "#8bc6f8",
+          "greenery": "#92bd70",
+          "transit": "#ffdc9a",
+          "landmark": "#ffe9bd",
+          "glow": 0.22666666666666668,
+          "roadGlow": 0.2,
+          "buildingAlpha": 0.66,
+          "sceneMood": "By 1948, the branch is visibly reorganizing streets, blocks, and civic space around preparedness culture.",
+          "infrastructureMix": 0.267
+        }
+      },
+      {
+        "year": 2028,
+        "globe": {
+          "baseColor": "#634b31",
+          "atmosphereTint": "#ffdaa2",
+          "fogTint": "#d0cab2",
+          "hueShift": 0.038,
+          "saturationShift": 0.093,
+          "brightnessShift": 0.023,
+          "fogDensity": 0.000147,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.093,
+              "contrast": 1.2,
+              "saturation": 1.3,
+              "gamma": 1.003,
+              "hue": 0.043
+            },
+            "elevation": {
+              "alpha": 0.333,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.26,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.16,
+              "gamma": 1,
+              "hue": 0.012
+            },
+            "biomes": {
+              "alpha": 0.32,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.273,
+              "gamma": 1,
+              "hue": 0.009
+            },
+            "hydrology": {
+              "alpha": 0.447,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.247,
+              "gamma": 1,
+              "hue": 0.02
+            },
+            "settlement": {
+              "alpha": 0.52,
+              "brightness": 1.16,
+              "contrast": 1.213,
+              "saturation": 1.267,
+              "gamma": 1.003,
+              "hue": 0.013
+            }
+          }
+        },
+        "local": {
+          "accent": "#ffd99a",
+          "road": "#dec594",
+          "hub": "#fff5d1",
+          "facade": "#dcc08d",
+          "roof": "#f8e6c9",
+          "parcel": "#786044",
+          "plaza": "#eadbbc",
+          "water": "#8ec7f8",
+          "greenery": "#9ebf73",
+          "transit": "#ffdd9e",
+          "landmark": "#ffeabf",
+          "glow": 0.34,
+          "roadGlow": 0.24,
+          "buildingAlpha": 0.7,
+          "sceneMood": "By 2028, the branch has fully reorganized its cities around preparedness culture.",
+          "infrastructureMix": 0.373
+        }
+      },
+      {
+        "year": 2168,
+        "globe": {
+          "baseColor": "#72593a",
+          "atmosphereTint": "#ffdba5",
+          "fogTint": "#d0cab2",
+          "hueShift": 0.048,
+          "saturationShift": 0.12,
+          "brightnessShift": 0.04,
+          "fogDensity": 0.00013,
+          "layerStyles": {
+            "surface": {
+              "alpha": 1,
+              "brightness": 1.12,
+              "contrast": 1.24,
+              "saturation": 1.36,
+              "gamma": 1.03,
+              "hue": 0.05
+            },
+            "elevation": {
+              "alpha": 0.36,
+              "brightness": 1.04,
+              "contrast": 1.12,
+              "saturation": 1.02,
+              "gamma": 1,
+              "hue": 0
+            },
+            "climate": {
+              "alpha": 0.2,
+              "brightness": 1.03,
+              "contrast": 1.05,
+              "saturation": 1.1,
+              "gamma": 1,
+              "hue": 0.012
+            },
+            "biomes": {
+              "alpha": 0.36,
+              "brightness": 1.02,
+              "contrast": 1.08,
+              "saturation": 1.32,
+              "gamma": 1,
+              "hue": 0.009
+            },
+            "hydrology": {
+              "alpha": 0.5,
+              "brightness": 1.06,
+              "contrast": 1.12,
+              "saturation": 1.28,
+              "gamma": 1,
+              "hue": 0.02
+            },
+            "settlement": {
+              "alpha": 0.6,
+              "brightness": 1.2,
+              "contrast": 1.26,
+              "saturation": 1.34,
+              "gamma": 1.03,
+              "hue": 0.013
+            }
+          }
+        },
+        "local": {
+          "accent": "#ffdb9d",
+          "road": "#dfc696",
+          "hub": "#fff5d3",
+          "facade": "#dec08d",
+          "roof": "#f8e7cc",
+          "parcel": "#7d6548",
+          "plaza": "#ebdcbc",
+          "water": "#90c9f8",
+          "greenery": "#9ebf73",
+          "transit": "#ffdfa3",
+          "landmark": "#ffebc2",
+          "glow": 0.34,
+          "roadGlow": 0.28,
+          "buildingAlpha": 0.74,
+          "sceneMood": "By 2168, the branch has fully reorganized its cities around preparedness culture.",
+          "infrastructureMix": 0.48
+        }
+      }
+    ]
   }
 }
