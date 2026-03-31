@@ -1,6 +1,41 @@
 const DEFAULT_ION_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIyOWQ4YzUzYy0zMTAwLTRmZGMtYWVlMi1hNDYwZGNhMjE4YWUiLCJpZCI6NDA4MjE3LCJpYXQiOjE3NzQzMzEzOTF9.akI_d21xq7K1IKDuYAydgCibCrYhLU7lDKAPb0ohYZA";
 const ION_SATELLITE_ASSET_ID = 3830183;
 const CATALOG_URL = "./datasets/catalog.json";
+const STARTER_UNIVERSE_COUNT = 120;
+
+const runtimeBranchSeeds = [
+  { label: "Open Printing", year: 1439, setup: "trade-port printing spreads before monarchies can lock it down", vector: "knowledge acceleration" },
+  { label: "Battery Leap", year: 1916, setup: "dense storage goes mainstream decades early", vector: "distributed energy" },
+  { label: "Ocean Cities", year: 1821, setup: "desalination ships remake water politics along every coast", vector: "maritime urbanism" },
+  { label: "Planetary Watch", year: 1908, setup: "asteroid defense becomes a planetary mission after a sky shock", vector: "preparedness culture" },
+  { label: "Monsoon Compute", year: 1988, setup: "mesh forecasting networks arrive before consumer social media", vector: "civic computation" }
+];
+
+const runtimeFutureArcs = [
+  { label: "Research Commonwealth", consequence: "prestige shifts from scarcity control to openly useful discovery", endState: "planetary life organizes around public laboratories and restoration charters" },
+  { label: "Pelagic Union", consequence: "ports and current routes matter more than old inland power centers", endState: "floating districts and reef metropolises become the dominant urban form" },
+  { label: "Prepared Planet", consequence: "simulations and rehearsals become more trusted than panic politics", endState: "Earth expands into orbit with resilience engineering as a civic identity" },
+  { label: "Soft Grid Era", consequence: "local abundance rewrites housing, industry, and diplomacy from below", endState: "decentralized fabrication belts replace many fossil-era chokepoints" }
+];
+
+const runtimeRegions = [
+  { name: "London", lat: 51.5, lng: -0.1 },
+  { name: "Amazon Basin", lat: -4, lng: -63 },
+  { name: "Cairo", lat: 30, lng: 31 },
+  { name: "Lagos", lat: 6.5, lng: 3.4 },
+  { name: "Mumbai", lat: 19, lng: 72.8 },
+  { name: "Tokyo Bay", lat: 35.6, lng: 139.7 },
+  { name: "Arctic Gate", lat: 78, lng: 15 },
+  { name: "Sydney Shelf", lat: -33.8, lng: 151.2 }
+];
+
+const settlementStartRules = {
+  "knowledge acceleration": { year: -3800, reason: "Dense learning exchange begins after stable early settlements appear in this branch." },
+  "distributed energy": { year: -3200, reason: "This branch becomes interactive from its first durable settlement and storage societies." },
+  "maritime urbanism": { year: -4200, reason: "Permanent coastal settlements form early in this branch and anchor the interactive timeline." },
+  "preparedness culture": { year: -3000, reason: "The first resilient settlement networks define the start of this branch timeline." },
+  "civic computation": { year: -3400, reason: "The branch timeline begins at its first organized settlements rather than at early-human migration eras." }
+};
 
 const eraTemplates = [
   { label: "Origin", altitude: 18000000 },
@@ -47,7 +82,8 @@ const state = {
   baseMode: "terrain",
   selectedHotspotIndex: 0,
   streetMode: false,
-  currentZoomTierId: "district"
+  currentZoomTierId: "district",
+  timelineRenderTimer: null
 };
 
 const viewerState = {
@@ -87,6 +123,8 @@ const elements = {
   hotspotTitle: document.querySelector("#hotspot-title"),
   hotspotCopy: document.querySelector("#hotspot-copy"),
   streetViewButton: document.querySelector("#street-view-button"),
+  zoomInButton: document.querySelector("#zoom-in-button"),
+  zoomOutButton: document.querySelector("#zoom-out-button"),
   promptTitle: document.querySelector("#prompt-title"),
   promptCopy: document.querySelector("#prompt-copy"),
   seedInput: document.querySelector("#seed-input"),
@@ -119,7 +157,7 @@ function initializeFromUrl() {
   if (!Number.isNaN(era) && era >= 0 && era < eraTemplates.length) {
     state.eraIndex = era;
   }
-  if (!Number.isNaN(year) && year > 0) {
+  if (!Number.isNaN(year)) {
     state.currentYear = year;
     state.hasExplicitYear = true;
   }
@@ -199,6 +237,262 @@ function hashString(value) {
     result = (result * 31 + value.charCodeAt(index)) >>> 0;
   }
   return result;
+}
+
+function wrapIndex(index, length) {
+  return ((index % length) + length) % length;
+}
+
+function getSettlementStart(manifest) {
+  return settlementStartRules[manifest.vector] || {
+    year: -3500,
+    reason: "The interactive timeline begins at the first durable settlements in this branch."
+  };
+}
+
+function buildRuntimeBranch(seed) {
+  const normalizedSeed = Math.max(1, Number(seed) || 1);
+  const base = runtimeBranchSeeds[wrapIndex(normalizedSeed - 1, runtimeBranchSeeds.length)];
+  const arc = runtimeFutureArcs[wrapIndex(Math.floor((normalizedSeed - 1) / runtimeBranchSeeds.length), runtimeFutureArcs.length)];
+  const regionA = runtimeRegions[wrapIndex(normalizedSeed * 3, runtimeRegions.length)];
+  const regionB = runtimeRegions[wrapIndex((normalizedSeed * 5) + 1, runtimeRegions.length)];
+  const regionC = runtimeRegions[wrapIndex((normalizedSeed * 7) + 2, runtimeRegions.length)];
+  const branchHash = hashString(`${normalizedSeed}:${base.label}:${arc.label}`);
+  const yearSeries = eraTemplates.map((era) => base.year + [0, 40, 120, 260][eraTemplates.indexOf(era)]);
+  const manifest = {
+    seed: normalizedSeed,
+    code: `ALT-${String(normalizedSeed).padStart(6, "0")}`,
+    title: `${base.label} / ${arc.label}`,
+    premise: `Seed ${normalizedSeed} follows a world where ${base.setup}, spreading first through ${regionA.name} and ${regionB.name}.`,
+    summary: `${base.vector} becomes the dominant organizing logic of this branch.`,
+    future: arc.endState,
+    differences: `${arc.consequence}. Terrain, water access, climate patterns, and settlement corridors gradually reorganize around ${base.vector}.`,
+    vector: base.vector,
+    prompt: `Near-Earth derivative world where ${base.setup}, reshaping ${regionA.name}, ${regionB.name}, and ${regionC.name}, ending in ${arc.endState}.`,
+    physicalModel: {
+      verticalExaggeration: 1 + ((branchHash % 7) * 0.035),
+      verticalReferenceHeight: 0,
+      seaLevelShiftMeters: ((branchHash % 9) - 4) * 22,
+      climateBiasCelsius: ((branchHash % 11) - 5) * 0.4,
+      baseColor: "#0b213d"
+    },
+    searchText: `${base.label} ${base.setup} ${base.vector} ${arc.label} ${arc.consequence} ${arc.endState} ${regionA.name} ${regionB.name} ${regionC.name}`.toLowerCase(),
+    hotspots: [
+      { name: regionA.name, lat: regionA.lat + ((branchHash % 3) - 1) * 2.4, lng: regionA.lng + ((branchHash % 5) - 2) * 4.2, detail: `${regionA.name} is the first region where the new branch stabilizes.` },
+      { name: regionB.name, lat: regionB.lat + (((branchHash + 1) % 3) - 1) * 2.2, lng: regionB.lng + (((branchHash + 3) % 5) - 2) * 4.4, detail: `${regionB.name} becomes the large-scale systems hinge of this universe.` },
+      { name: regionC.name, lat: regionC.lat + (((branchHash + 2) % 3) - 1) * 2.4, lng: regionC.lng + (((branchHash + 4) % 5) - 2) * 4.1, detail: `${regionC.name} shows the late-stage consequence of the divergence.` }
+    ],
+    eras: [
+      { year: base.year, title: `${arc.label} Origin`, summary: `In ${base.year}, ${base.setup}.`, future: arc.consequence, camera: "Global orbit", altitude: 18000000 },
+      { year: base.year + 40, title: `${arc.label} Expansion`, summary: `${base.vector} expands through connected settlements by ${base.year + 40}.`, future: arc.consequence, camera: "Continental sweep", altitude: 9000000 },
+      { year: base.year + 120, title: `${arc.label} Realignment`, summary: `${base.vector} reorganizes institutions and landscapes by ${base.year + 120}.`, future: arc.endState, camera: "Regional scan", altitude: 5000000 },
+      { year: base.year + 260, title: `${arc.label} Far Future`, summary: `${base.vector} defines the future horizon by ${base.year + 260}.`, future: `The branch culminates in ${arc.endState}.`, camera: "Lower atmosphere pass", altitude: 2600000 }
+    ],
+    layers: {
+      surface: { id: "surface", label: "Surface", description: "Runtime-generated branch surface." },
+      climate: { id: "climate", label: "Climate", description: "Runtime-generated climate layer." },
+      settlement: { id: "settlement", label: "Settlement", description: "Runtime-generated settlement layer." }
+    }
+  };
+  manifest.visualProfile = buildVisualProfile(manifest);
+  const settlementStart = getSettlementStart(manifest);
+  manifest.processing = {
+    datasetClass: "Runtime generated branch",
+    historyRange: {
+      startYear: settlementStart.year,
+      endYear: manifest.eras[manifest.eras.length - 1].year,
+      startReason: settlementStart.reason,
+      authoredStartYear: manifest.eras[0].year,
+      authoredEndYear: manifest.eras[manifest.eras.length - 1].year
+    }
+  };
+  return manifest;
+}
+
+function buildRuntimeCatalogEntry(seed) {
+  const manifest = buildRuntimeBranch(seed);
+  return {
+    seed: manifest.seed,
+    code: manifest.code,
+    title: manifest.title,
+    summary: manifest.summary,
+    searchText: manifest.searchText,
+    searchSnippet: manifest.premise,
+    matchReason: "Runtime generated branch",
+    runtimeGenerated: true
+  };
+}
+
+function getInteractiveStartYear(manifest) {
+  return manifest?.processing?.historyRange?.startYear
+    ?? manifest?.processing?.yearlyIndexData?.interactiveStartYear
+    ?? manifest?.processing?.yearlyIndexData?.firstSettlementYear
+    ?? manifest?.processing?.yearlyIndexData?.startYear
+    ?? manifest?.eras?.[0]?.year
+    ?? 0;
+}
+
+function buildRuntimeYearCatalog(manifest) {
+  const settlementStart = getSettlementStart(manifest);
+  const startYear = settlementStart.year;
+  const endYear = manifest.eras[manifest.eras.length - 1].year;
+  return {
+    generatedAt: new Date().toISOString(),
+    startYear,
+    endYear,
+    firstSettlementYear: settlementStart.year,
+    firstSettlementReason: settlementStart.reason,
+    interactiveStartYear: settlementStart.year,
+    historyStartYear: settlementStart.year,
+    historyEndYear: endYear,
+    historyStartReason: settlementStart.reason,
+    authoredStartYear: manifest.eras[0].year,
+    authoredEndYear: endYear,
+    model: {
+      startSeaLevel: manifest.physicalModel?.seaLevelShiftMeters || 0,
+      climateBias: manifest.physicalModel?.climateBiasCelsius || 0,
+      settlementMean: 0.34 + ((manifest.seed % 5) * 0.03),
+      hydrologyMean: 0.36 + ((manifest.seed % 7) * 0.02),
+      iceBase: 0.72
+    },
+    count: endYear - manifest.eras[0].year + 1,
+    years: (manifest.eras || []).map((era, index) => ({
+      year: era.year,
+      eraIndex: index,
+      nextEraIndex: Math.min(index + 1, manifest.eras.length - 1)
+    }))
+  };
+}
+
+function buildRuntimeLocalScenes(manifest) {
+  return {
+    generatedAt: new Date().toISOString(),
+    stageOrder: CLIENT_STAGE_ORDER,
+    hotspots: (manifest.hotspots || []).map((hotspot, hotspotIndex) => {
+      const hotspotHash = hashString(`${manifest.seed}:${hotspotIndex}:${hotspot.name}`);
+      const baseOffset = ((hotspotHash % 7) - 3) * 0.004;
+      return {
+        hotspotIndex,
+        name: hotspot.name,
+        lat: hotspot.lat,
+        lng: hotspot.lng,
+        settlementScore: Number((0.34 + ((hotspotHash % 11) * 0.045)).toFixed(3)),
+        stageScenes: CLIENT_STAGE_ORDER.map((stageId, stageIndex) => {
+          const config = CLIENT_STAGE_CONFIG[stageId];
+          const focus = {
+            lat: Number((hotspot.lat + baseOffset).toFixed(6)),
+            lng: Number((hotspot.lng - baseOffset).toFixed(6))
+          };
+          const roads = [];
+          const buildings = [];
+          const plazas = [];
+          const landmarks = [];
+          const water = [];
+          const greenways = [];
+          const radius = 80 + (stageIndex * 30);
+          const segmentCount = stageIndex <= 2 ? 2 + stageIndex : 4 + (stageIndex * 2);
+          for (let index = 0; index < segmentCount; index += 1) {
+            const spread = (index - (segmentCount / 2)) * (0.004 + (stageIndex * 0.0008));
+            roads.push({
+              kind: stageIndex <= 2 ? "trail" : "street",
+              width: stageIndex <= 2 ? 2 : 4 + Math.max(0, stageIndex - 3),
+              points: [
+                [Number((focus.lng - 0.006).toFixed(6)), Number((focus.lat + spread).toFixed(6))],
+                [Number((focus.lng + 0.006).toFixed(6)), Number((focus.lat + spread).toFixed(6))]
+              ]
+            });
+          }
+          if (stageIndex >= 2) {
+            plazas.push({
+              kind: stageId === "agrarian" ? "market-green" : "civic-plaza",
+              center: [focus.lng, focus.lat],
+              polygon: [
+                [focus.lng - 0.0015, focus.lat - 0.0012],
+                [focus.lng + 0.0015, focus.lat - 0.0012],
+                [focus.lng + 0.0015, focus.lat + 0.0012],
+                [focus.lng - 0.0015, focus.lat + 0.0012]
+              ]
+            });
+          }
+          const buildingCount = stageIndex <= 1 ? 0 : stageIndex === 2 ? 6 : 12 + (stageIndex * 8);
+          for (let index = 0; index < buildingCount; index += 1) {
+            const angle = (index / Math.max(buildingCount, 1)) * Math.PI * 2;
+            const distance = 0.0015 + ((index % 5) * 0.0008) + (stageIndex * 0.0002);
+            buildings.push({
+              center: [
+                Number((focus.lng + (Math.cos(angle) * distance)).toFixed(6)),
+                Number((focus.lat + (Math.sin(angle) * distance)).toFixed(6))
+              ],
+              width: stageIndex <= 2 ? 10 : 14 + (stageIndex * 2),
+              depth: stageIndex <= 2 ? 9 : 12 + (stageIndex * 2),
+              height: stageIndex <= 2 ? 7 + (index % 4) : 20 + (stageIndex * 16) + (index % 7)
+            });
+          }
+          if (stageIndex >= 4) {
+            landmarks.push({
+              kind: config.label,
+              center: [focus.lng, focus.lat],
+              radius: 18 + (stageIndex * 4),
+              height: 54 + (stageIndex * 24)
+            });
+          }
+          if (stageIndex >= 3) {
+            water.push({
+              width: 18 + (stageIndex * 3),
+              points: [
+                [Number((focus.lng - 0.007).toFixed(6)), Number((focus.lat - 0.004).toFixed(6))],
+                [Number((focus.lng + 0.007).toFixed(6)), Number((focus.lat + 0.004).toFixed(6))]
+              ]
+            });
+            greenways.push({
+              width: 24 + (stageIndex * 3),
+              points: [
+                [Number((focus.lng - 0.006).toFixed(6)), Number((focus.lat + 0.005).toFixed(6))],
+                [Number((focus.lng + 0.006).toFixed(6)), Number((focus.lat + 0.005).toFixed(6))]
+              ]
+            });
+          }
+          return {
+            stageId,
+            stageLabel: config.label,
+            builtEnvironmentLevel: config.builtEnvironmentLevel,
+            detailMode: config.detailMode,
+            allowStreetMode: config.allowStreetMode,
+            yearRange: stageId === "forager" ? { start: getInteractiveStartYear(manifest), end: -1500 }
+              : stageId === "proto-settlement" ? { start: -1499, end: 1199 }
+              : stageId === "agrarian" ? { start: 1200, end: 1759 }
+              : stageId === "industrial" ? { start: 1760, end: 2069 }
+              : stageId === "networked" ? { start: 2070, end: 2349 }
+              : stageId === "post-planetary" ? { start: 2350, end: 10000 }
+              : { start: getInteractiveStartYear(manifest), end: -4001 },
+            description: `${hotspot.name} is shown as ${config.label.toLowerCase()}-era local form for this branch year.`,
+            theme: manifest.visualProfile?.eraStates?.[0]?.local || {},
+            focus,
+            focusAltitude: stageIndex <= 2 ? 180 : stageIndex === 3 ? 140 : 92 - ((stageIndex - 4) * 10),
+            focusRangeMeters: stageIndex <= 2 ? 160 : stageIndex === 3 ? 120 : 72 - ((stageIndex - 4) * 12),
+            pitchDegrees: stageIndex <= 2 ? 64 : 72 + (stageIndex * 2),
+            headingDegrees: hotspotHash % 360,
+            radiusMeters: radius * 4,
+            streetSegments: roads,
+            buildings,
+            hubs: [],
+            landmarks,
+            plazas,
+            parcels: [],
+            water,
+            transit: [],
+            greenways,
+            zoomTiers: [
+              { id: "district", label: stageIndex <= 2 ? "Region" : "District", maxCameraHeight: 2400, roads: roads.slice(0, Math.max(1, Math.ceil(roads.length / 3))), buildings: buildings.slice(0, Math.max(0, Math.ceil(buildings.length / 5))), hubs: [], landmarks: landmarks.slice(0, 1), plazas: plazas.slice(0, 1), parcels: [], water, transit: [], greenways },
+              { id: "neighborhood", label: stageIndex <= 2 ? "Camp" : "Neighborhood", maxCameraHeight: 1200, roads: roads.slice(0, Math.max(1, Math.ceil(roads.length / 2))), buildings: buildings.slice(0, Math.max(0, Math.ceil(buildings.length / 2))), hubs: [], landmarks, plazas, parcels: [], water, transit: [], greenways },
+              { id: "block", label: stageIndex <= 2 ? "Cluster" : "Block", maxCameraHeight: 520, roads, buildings: buildings.slice(0, Math.max(0, Math.ceil(buildings.length * 0.8))), hubs: [], landmarks, plazas, parcels: [], water, transit: [], greenways },
+              { id: "street", label: stageIndex <= 2 ? "Ground" : "Street", maxCameraHeight: 190, roads, buildings, hubs: [], landmarks, plazas, parcels: [], water, transit: [], greenways }
+            ]
+          };
+        })
+      };
+    })
+  };
 }
 
 function clamp(value, min, max) {
@@ -307,10 +601,10 @@ const CLIENT_STAGE_ACCELERATION_RULES = {
 
 function getClientBaselineStageIdForYear(year) {
   if (year < -10000) return "prehuman";
-  if (year < -4000) return "forager";
-  if (year < 1200) return "proto-settlement";
-  if (year < 1880) return "agrarian";
-  if (year < 2080) return "industrial";
+  if (year < -3500) return "forager";
+  if (year < 900) return "proto-settlement";
+  if (year < 1760) return "agrarian";
+  if (year < 2070) return "industrial";
   if (year < 2350) return "networked";
   return "post-planetary";
 }
@@ -349,13 +643,13 @@ async function loadCatalog() {
 }
 
 async function loadManifest(seed) {
-  const entry = getCatalogEntry(seed);
-  if (!entry) {
-    return null;
+  const entry = getCatalogEntry(seed) || buildRuntimeCatalogEntry(seed);
+  if (entry.runtimeGenerated) {
+    return buildRuntimeBranch(seed);
   }
   const response = await fetch(entry.manifest, { cache: "no-store" });
   if (!response.ok) {
-    return null;
+    return buildRuntimeBranch(seed);
   }
   return response.json();
 }
@@ -373,6 +667,9 @@ function resolveYearPath(template, year) {
 }
 
 async function loadYearCatalog(manifest) {
+  if (manifest?.processing?.yearlyIndexData) {
+    return manifest.processing.yearlyIndexData;
+  }
   const yearlyIndexPath = manifest?.processing?.products?.yearlyIndex;
   return yearlyIndexPath ? loadJson(yearlyIndexPath) : null;
 }
@@ -541,11 +838,11 @@ function synthesizeYearState(manifest, yearCatalog, year) {
 }
 
 function syncCurrentYear(manifest, yearCatalog) {
-  const startYear = yearCatalog?.startYear ?? manifest?.eras?.[0]?.year ?? 0;
+  const startYear = yearCatalog?.interactiveStartYear ?? yearCatalog?.firstSettlementYear ?? yearCatalog?.startYear ?? manifest?.eras?.[0]?.year ?? 0;
   const endYear = yearCatalog?.endYear ?? manifest?.eras?.[manifest.eras.length - 1]?.year ?? startYear;
   const desired = state.hasExplicitYear
     ? (state.currentYear ?? startYear)
-    : (manifest?.eras?.[state.eraIndex]?.year ?? yearCatalog?.authoredStartYear ?? startYear);
+    : (manifest?.eras?.[state.eraIndex]?.year ?? yearCatalog?.authoredStartYear ?? yearCatalog?.firstSettlementYear ?? startYear);
   state.currentYear = clamp(desired, startYear, endYear);
 }
 
@@ -585,10 +882,11 @@ function getActiveLocalScene() {
   const hotspotScenes = state.activeLocalScenes?.hotspots?.[state.selectedHotspotIndex];
   const activeStage = state.activeYearState?.civilizationStage;
   if (activeStage && hotspotScenes?.stageScenes?.length) {
-    return hotspotScenes.stageScenes.find((scene) => scene.stageId === activeStage)
-      || hotspotScenes.stageScenes.find((scene) => scene.stageId === "agrarian")
-      || hotspotScenes.stageScenes[0]
-      || null;
+    return hotspotScenes.stageScenes.find((scene) => scene.stageId === activeStage && (!scene.yearRange || (state.currentYear >= scene.yearRange.start && state.currentYear <= scene.yearRange.end)))
+      || hotspotScenes.stageScenes.find((scene) => scene.stageId === activeStage)
+        || hotspotScenes.stageScenes.find((scene) => scene.stageId === "agrarian")
+        || hotspotScenes.stageScenes[0]
+        || null;
   }
   const sceneEraIndex = state.activeYearState?.eraIndex ?? state.eraIndex;
   return hotspotScenes?.eraScenes?.[sceneEraIndex] || hotspotScenes?.eraScenes?.[state.eraIndex] || null;
@@ -607,6 +905,17 @@ function updateStreetViewButton() {
   const modeLabel = getSceneModeLabel(localScene);
   elements.streetViewButton.textContent = `Zoom To ${modeLabel} Detail`;
   elements.streetViewButton.disabled = !state.activeManifest || !localScene;
+}
+
+function zoomByFactor(direction) {
+  if (!viewerState.viewer) return;
+  const cameraHeight = viewerState.viewer.camera.positionCartographic?.height || 1000;
+  const amount = direction === "in" ? Math.max(cameraHeight * 0.45, 60) : Math.max(cameraHeight * 0.7, 120);
+  if (direction === "in") {
+    viewerState.viewer.camera.zoomIn(amount);
+  } else {
+    viewerState.viewer.camera.zoomOut(amount);
+  }
 }
 
 function getActiveZoomTier(localScene) {
@@ -995,14 +1304,22 @@ function renderLocalDetailScene(manifest) {
   const roadWidthScale = (streetVisuals ? 1.35 : 0.9) + (stageLevel * 0.12);
   const buildingAlpha = streetVisuals ? (runtimeTheme.buildingAlpha || 0.72) : Math.max((runtimeTheme.buildingAlpha || 0.62) - 0.16, 0.32);
   const outlineAlpha = streetVisuals ? 0.7 : 0.42;
-  const allRoads = visibleTiers.flatMap((tier) => tier.roads || []);
-  const allBuildings = visibleTiers.flatMap((tier) => tier.buildings || []);
+  const yearValue = state.activeYearState?.year ?? state.currentYear ?? 0;
+  const earlySettlement = stageLevel <= 2;
+  const agrarianSettlement = stageLevel === 3;
+  const allRoads = visibleTiers.flatMap((tier) => tier.roads || []).filter((road) => !earlySettlement || road.kind !== "avenue");
+  const allBuildings = visibleTiers.flatMap((tier) => tier.buildings || []).filter((_, index) => {
+    if (earlySettlement) return index < 8;
+    if (agrarianSettlement) return index % 2 === 0;
+    if (yearValue < 1900) return index % 3 !== 1;
+    return true;
+  });
   const allHubs = visibleTiers.flatMap((tier) => tier.hubs || []);
-  const allLandmarks = visibleTiers.flatMap((tier) => tier.landmarks || []);
+  const allLandmarks = stageLevel >= 4 ? visibleTiers.flatMap((tier) => tier.landmarks || []) : [];
   const allPlazas = visibleTiers.flatMap((tier) => tier.plazas || []);
   const allParcels = visibleTiers.flatMap((tier) => tier.parcels || []);
   const allWater = visibleTiers.flatMap((tier) => tier.water || []);
-  const allTransit = visibleTiers.flatMap((tier) => tier.transit || []);
+  const allTransit = stageLevel >= 4 && yearValue >= 1880 ? visibleTiers.flatMap((tier) => tier.transit || []) : [];
   const allGreenways = visibleTiers.flatMap((tier) => tier.greenways || []);
 
   allGreenways.forEach((greenway) => {
@@ -1251,14 +1568,14 @@ function renderLayerControls(manifest) {
 function renderTimeline(manifest) {
   elements.timelineStops.innerHTML = "";
   const yearCatalog = state.activeYearCatalog;
-  const startYear = yearCatalog?.startYear ?? manifest?.eras?.[0]?.year ?? 0;
+  const startYear = yearCatalog?.interactiveStartYear ?? yearCatalog?.firstSettlementYear ?? yearCatalog?.startYear ?? manifest?.eras?.[0]?.year ?? 0;
   const endYear = yearCatalog?.endYear ?? manifest?.eras?.[manifest.eras.length - 1]?.year ?? startYear;
   elements.eraSlider.min = String(startYear);
   elements.eraSlider.max = String(endYear);
   elements.eraSlider.step = "1";
   elements.eraSlider.value = String(state.currentYear ?? startYear);
-  elements.timelineHeading.textContent = yearCatalog?.historyStartReason
-    ? `${manifest.vector || "branch cascade"} • from ${yearCatalog.startYear}`
+  elements.timelineHeading.textContent = yearCatalog?.firstSettlementReason
+    ? `${manifest.vector || "branch cascade"} - interactive timeline from ${startYear}`
     : (manifest.vector || "branch cascade");
 
   (manifest?.eras || []).forEach((era, index) => {
@@ -1282,7 +1599,7 @@ function renderSearchResults(results, query = "") {
   if (!results.length) {
     const empty = document.createElement("article");
     empty.className = "result-card empty-result";
-    empty.innerHTML = `<strong>No dataset matches</strong><p>No precomputed universes matched "${query}".</p>`;
+    empty.innerHTML = `<strong>No starter-catalog matches</strong><p>No starter universes matched "${query}". Try a seed number to synthesize a new branch on demand.</p>`;
     elements.searchResults.appendChild(empty);
     return;
   }
@@ -1317,7 +1634,13 @@ function searchCatalog(query) {
     return;
   }
 
-  const results = state.catalog.filter((entry) => (entry.searchText || "").includes(normalized)).slice(0, 24);
+  const numericSeed = Number.parseInt(normalized, 10);
+  const starterMatches = state.catalog.filter((entry) => (entry.searchText || "").includes(normalized)).slice(0, 24);
+  const runtimeMatches = [];
+  if (!Number.isNaN(numericSeed) && numericSeed > 0 && !state.catalogMap.has(String(numericSeed))) {
+    runtimeMatches.push(buildRuntimeCatalogEntry(numericSeed));
+  }
+  const results = [...runtimeMatches, ...starterMatches].slice(0, 24);
   elements.searchStatus.textContent = results.length ? `${results.length} found` : "No matches";
   renderSearchResults(results, normalized);
 }
@@ -1477,8 +1800,12 @@ async function render() {
 
   state.selectedHotspotIndex = clamp(state.selectedHotspotIndex, 0, Math.max((manifest.hotspots?.length || 1) - 1, 0));
   const localScenesPath = manifest?.processing?.products?.localScenes;
-  state.activeLocalScenes = localScenesPath ? await loadJson(localScenesPath) : null;
-  state.activeYearCatalog = await loadYearCatalog(manifest);
+  state.activeLocalScenes = manifest?.processing?.runtimeGenerated
+    ? buildRuntimeLocalScenes(manifest)
+    : (localScenesPath ? await loadJson(localScenesPath) : null);
+  state.activeYearCatalog = manifest?.processing?.runtimeGenerated
+    ? buildRuntimeYearCatalog(manifest)
+    : await loadYearCatalog(manifest);
   syncCurrentYear(manifest, state.activeYearCatalog);
   state.activeYearState = await loadYearState(manifest, state.activeYearCatalog, state.currentYear);
   state.activeYearIndex = state.activeYearCatalog?.years?.findIndex((item) => item.year === state.currentYear) ?? null;
@@ -1499,8 +1826,8 @@ async function render() {
   elements.yearBadge.textContent = String(activeYearState?.year || era?.year || "0000");
   elements.modeTitle.textContent = activeYearState?.phase || era?.camera || "Global orbit";
   elements.modeCopy.textContent = `${activeYearState?.summary || era?.future || manifest.summary} ${activeYearState?.branchOverrideReason || ""} ${describeProcessing(manifest)}`;
-  elements.timelineHeading.textContent = state.activeYearCatalog?.historyStartReason
-    ? `${manifest.vector || "branch cascade"} • from ${state.activeYearCatalog.startYear}`
+  elements.timelineHeading.textContent = state.activeYearCatalog?.firstSettlementReason
+    ? `${manifest.vector || "branch cascade"} - interactive timeline from ${state.activeYearCatalog.interactiveStartYear ?? state.activeYearCatalog.firstSettlementYear ?? state.activeYearCatalog.startYear}`
     : (manifest.vector || "branch cascade");
   elements.summaryTitle.textContent = activeYearState ? `${activeYearState.year} ${stageInfo.label.toLowerCase()} world state` : (era?.summary || manifest.summary);
   elements.summaryCopy.textContent = activeYearState
@@ -1508,7 +1835,7 @@ async function render() {
     : manifest.differences;
   elements.futureTitle.textContent = activeYearState ? "Planet systems" : (era?.future || manifest.future);
   elements.futureCopy.textContent = activeYearState
-    ? `Stage ${stageInfo.label.toLowerCase()}, settlement intensity ${Math.round(activeYearState.systems.settlement.intensityIndex * 100)}%, land restoration ${Math.round(activeYearState.systems.landUse.restorationShare * 100)}%, polar ice ${Math.round(activeYearState.systems.ice.polarExtentIndex * 100)}%. ${state.activeYearCatalog?.historyStartReason || ""}`
+    ? `Stage ${stageInfo.label.toLowerCase()}, settlement intensity ${Math.round(activeYearState.systems.settlement.intensityIndex * 100)}%, land restoration ${Math.round(activeYearState.systems.landUse.restorationShare * 100)}%, polar ice ${Math.round(activeYearState.systems.ice.polarExtentIndex * 100)}%. ${state.activeYearCatalog?.firstSettlementReason || state.activeYearCatalog?.historyStartReason || ""}`
     : manifest.future;
   elements.promptTitle.textContent = "Dataset lineage";
   elements.promptCopy.textContent = manifest.prompt;
@@ -1543,8 +1870,7 @@ async function render() {
 }
 
 elements.randomizeButton.addEventListener("click", async () => {
-  const randomEntry = state.catalog[Math.floor(Math.random() * state.catalog.length)];
-  state.seed = randomEntry ? randomEntry.seed : 1;
+  state.seed = Math.max(1, Math.floor(Math.random() * 999999) + 1);
   state.eraIndex = 0;
   state.currentYear = null;
   state.hasExplicitYear = false;
@@ -1565,9 +1891,7 @@ elements.loadButton.addEventListener("click", async () => {
 });
 
 elements.previousButton.addEventListener("click", async () => {
-  const currentIndex = state.catalog.findIndex((entry) => entry.seed === state.seed);
-  const nextEntry = state.catalog[Math.max(0, currentIndex - 1)] || state.catalog[0];
-  state.seed = nextEntry?.seed || 1;
+  state.seed = Math.max(1, state.seed - 1);
   state.eraIndex = 0;
   state.currentYear = null;
   state.hasExplicitYear = false;
@@ -1575,9 +1899,7 @@ elements.previousButton.addEventListener("click", async () => {
 });
 
 elements.nextButton.addEventListener("click", async () => {
-  const currentIndex = state.catalog.findIndex((entry) => entry.seed === state.seed);
-  const nextEntry = state.catalog[Math.min(state.catalog.length - 1, currentIndex + 1)] || state.catalog[0];
-  state.seed = nextEntry?.seed || 1;
+  state.seed = state.seed + 1;
   state.eraIndex = 0;
   state.currentYear = null;
   state.hasExplicitYear = false;
@@ -1603,9 +1925,28 @@ elements.streetViewButton.addEventListener("click", () => {
   }
 });
 
-elements.eraSlider.addEventListener("input", async (event) => {
+elements.zoomInButton?.addEventListener("click", () => {
+  zoomByFactor("in");
+});
+
+elements.zoomOutButton?.addEventListener("click", () => {
+  zoomByFactor("out");
+});
+
+elements.eraSlider.addEventListener("input", (event) => {
   state.currentYear = Number(event.target.value);
   state.hasExplicitYear = true;
+  elements.yearBadge.textContent = String(state.currentYear);
+  clearTimeout(state.timelineRenderTimer);
+  state.timelineRenderTimer = window.setTimeout(() => {
+    render();
+  }, 120);
+});
+
+elements.eraSlider.addEventListener("change", async (event) => {
+  state.currentYear = Number(event.target.value);
+  state.hasExplicitYear = true;
+  clearTimeout(state.timelineRenderTimer);
   await render();
 });
 

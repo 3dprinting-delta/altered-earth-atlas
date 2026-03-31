@@ -3,7 +3,7 @@ const path = require("path");
 
 const OUT_DIR = path.join(__dirname, "..", "datasets");
 const UNIVERSE_DIR = path.join(OUT_DIR, "universes");
-const SEED_COUNT = 24;
+const SEED_COUNT = 120;
 
 const branchSeeds = [
   { label: "Open Printing", year: 1439, setup: "trade-port printing spreads before monarchies can lock it down", vector: "knowledge acceleration" },

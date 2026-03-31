@@ -170,6 +170,14 @@ const HUMAN_START_RULES = {
   "civic computation": { startYear: -200000, reason: "This branch starts with early humans and allows branch logic to accelerate social coordination much later." }
 };
 
+const SETTLEMENT_START_RULES = {
+  "knowledge acceleration": { year: -3800, reason: "The interactive branch timeline begins with the first durable settlements that can support knowledge exchange." },
+  "distributed energy": { year: -3200, reason: "The interactive branch timeline begins at the first lasting settlements rather than at earliest humans." },
+  "maritime urbanism": { year: -4200, reason: "The branch timeline begins when stable coastal settlements first anchor its long-term history." },
+  "preparedness culture": { year: -3000, reason: "The interactive branch timeline starts with its first resilient settlement networks." },
+  "civic computation": { year: -3400, reason: "The branch timeline begins with organized settlements, not prehuman or nomadic eras." }
+};
+
 function readJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
 }
@@ -554,10 +562,10 @@ function getCivilizationStageConfig(stageId) {
 
 function getBaselineStageIdForYear(year) {
   if (year < -10000) return "prehuman";
-  if (year < -4000) return "forager";
-  if (year < 1200) return "proto-settlement";
-  if (year < 1880) return "agrarian";
-  if (year < 2080) return "industrial";
+  if (year < -3500) return "forager";
+  if (year < 900) return "proto-settlement";
+  if (year < 1760) return "agrarian";
+  if (year < 2070) return "industrial";
   if (year < 2350) return "networked";
   return "post-planetary";
 }
@@ -592,15 +600,22 @@ function resolveHumanHistoryRange(manifest) {
   const eras = manifest.eras || [];
   const firstEraYear = eras[0]?.year || 0;
   const lastEraYear = eras[eras.length - 1]?.year || firstEraYear;
-  const rule = HUMAN_START_RULES[manifest.vector] || {
+  const humanRule = HUMAN_START_RULES[manifest.vector] || {
     startYear: -180000,
     reason: "This branch starts at its earliest meaningful human baseline before authored divergence eras."
   };
-  const historyStartYear = Math.min(rule.startYear, firstEraYear);
+  const settlementRule = SETTLEMENT_START_RULES[manifest.vector] || {
+    year: -3500,
+    reason: "The interactive branch timeline begins at the first durable settlements."
+  };
+  const historyStartYear = Math.min(humanRule.startYear, firstEraYear);
+  const firstSettlementYear = Math.min(settlementRule.year, firstEraYear);
   return {
     historyStartYear,
     historyEndYear: lastEraYear,
-    historyStartReason: rule.reason,
+    historyStartReason: humanRule.reason,
+    firstSettlementYear,
+    firstSettlementReason: settlementRule.reason,
     authoredStartYear: firstEraYear,
     authoredEndYear: lastEraYear
   };
@@ -949,6 +964,7 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
 function buildLocalScenes(manifest, fields) {
   const theme = STREET_THEME_MAP[manifest.vector] || STREET_THEME_MAP["knowledge acceleration"];
   const visualProfile = manifest.visualProfile || buildVisualProfile(manifest);
+  const historyRange = resolveHumanHistoryRange(manifest);
   const hotspots = (manifest.hotspots || []).map((hotspot, hotspotIndex) => {
     const settlementScore = sampleSettlement(fields.settlements, hotspot.lat, hotspot.lng);
     const orientationSeed = ((manifest.seed * 37) + (hotspotIndex * 17)) % 360;
@@ -962,15 +978,24 @@ function buildLocalScenes(manifest, fields) {
       return buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, orientationSeed, orientation, stageId, localTheme);
     });
 
-    return {
-      hotspotIndex,
-      name: hotspot.name,
-      lat: hotspot.lat,
-      lng: hotspot.lng,
-      settlementScore: Number(settlementScore.toFixed(3)),
-      stageScenes
-    };
-  });
+      return {
+        hotspotIndex,
+        name: hotspot.name,
+        lat: hotspot.lat,
+        lng: hotspot.lng,
+        settlementScore: Number(settlementScore.toFixed(3)),
+        stageScenes: stageScenes.map((scene) => ({
+          ...scene,
+          yearRange: scene.stageId === "prehuman" ? { start: historyRange.historyStartYear, end: historyRange.firstSettlementYear - 1 }
+            : scene.stageId === "forager" ? { start: historyRange.firstSettlementYear, end: -1501 }
+            : scene.stageId === "proto-settlement" ? { start: -1500, end: 899 }
+            : scene.stageId === "agrarian" ? { start: 900, end: 1759 }
+            : scene.stageId === "industrial" ? { start: 1760, end: 2069 }
+            : scene.stageId === "networked" ? { start: 2070, end: 2349 }
+            : { start: 2350, end: historyRange.historyEndYear }
+        }))
+      };
+    });
 
   return {
     generatedAt: new Date().toISOString(),
@@ -1098,7 +1123,7 @@ function buildYearlyStates(manifest, fields) {
   const eras = manifest.eras || [];
   const visualStates = manifest.visualProfile?.eraStates || [];
   const historyRange = resolveHumanHistoryRange(manifest);
-  const startYear = historyRange.historyStartYear;
+  const startYear = historyRange.firstSettlementYear;
   const endYear = historyRange.historyEndYear;
   const authoredStartYear = historyRange.authoredStartYear;
   const startSeaLevel = manifest.physicalModel?.seaLevelShiftMeters || 0;
@@ -1210,6 +1235,8 @@ function buildYearlyStates(manifest, fields) {
       historyStartYear: historyRange.historyStartYear,
       historyEndYear: historyRange.historyEndYear,
       historyStartReason: historyRange.historyStartReason,
+      firstSettlementYear: historyRange.firstSettlementYear,
+      firstSettlementReason: historyRange.firstSettlementReason,
       summary: summarizeYearState(
         manifest,
         year,
@@ -1245,6 +1272,8 @@ function buildYearlyStates(manifest, fields) {
     historyStartYear: historyRange.historyStartYear,
     historyEndYear: historyRange.historyEndYear,
     historyStartReason: historyRange.historyStartReason,
+    firstSettlementYear: historyRange.firstSettlementYear,
+    firstSettlementReason: historyRange.firstSettlementReason,
     authoredStartYear: historyRange.authoredStartYear,
     authoredEndYear: historyRange.authoredEndYear,
     model: {
@@ -1471,6 +1500,9 @@ function buildUniverse(universeDir, sourceContext) {
     historyStartYear: yearlyStates.historyStartYear,
     historyEndYear: yearlyStates.historyEndYear,
     historyStartReason: yearlyStates.historyStartReason,
+    firstSettlementYear: yearlyStates.firstSettlementYear,
+    firstSettlementReason: yearlyStates.firstSettlementReason,
+    interactiveStartYear: yearlyStates.firstSettlementYear,
     authoredStartYear: yearlyStates.authoredStartYear,
     authoredEndYear: yearlyStates.authoredEndYear,
     model: yearlyStates.model,
@@ -1517,9 +1549,11 @@ function buildUniverse(universeDir, sourceContext) {
     generatedAt: new Date().toISOString(),
     grid: fields.grid,
     historyRange: {
-      startYear: yearlyStates.historyStartYear,
+      startYear: yearlyStates.firstSettlementYear,
       endYear: yearlyStates.historyEndYear,
-      startReason: yearlyStates.historyStartReason,
+      startReason: yearlyStates.firstSettlementReason,
+      historyStartYear: yearlyStates.historyStartYear,
+      historyStartReason: yearlyStates.historyStartReason,
       authoredStartYear: yearlyStates.authoredStartYear,
       authoredEndYear: yearlyStates.authoredEndYear
     },
