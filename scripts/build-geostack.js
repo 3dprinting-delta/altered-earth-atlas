@@ -758,10 +758,11 @@ function buildCampStageScene(manifest, hotspot, settlementScore, orientationSeed
 function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, orientationSeed, orientation, stageId, localTheme) {
   const profile = STAGE_SCENE_PROFILES[stageId];
   const stage = getCivilizationStageConfig(stageId);
+  const isAgrarian = stageId === "agrarian";
   const density = profile.density;
-  const blockRows = Math.max(2, Math.round(profile.blockRowsBase + (settlementScore * 3.8)));
-  const blockCols = Math.max(2, Math.round(profile.blockColsBase + (settlementScore * 4.4)));
-  const spacingMeters = Math.max(46, Math.round(profile.spacingBase - profile.spacingReduction - (settlementScore * 26)));
+  const blockRows = Math.max(isAgrarian ? 1 : 2, Math.round((isAgrarian ? 2 : profile.blockRowsBase) + (settlementScore * (isAgrarian ? 1.8 : 3.8))));
+  const blockCols = Math.max(isAgrarian ? 1 : 2, Math.round((isAgrarian ? 2 : profile.blockColsBase) + (settlementScore * (isAgrarian ? 2.2 : 4.4))));
+  const spacingMeters = Math.max(isAgrarian ? 72 : 46, Math.round((isAgrarian ? profile.spacingBase + 16 : profile.spacingBase) - profile.spacingReduction - (settlementScore * (isAgrarian ? 12 : 26))));
   const streetSegments = [];
   const secondarySegments = [];
   const alleySegments = [];
@@ -784,8 +785,8 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
     const startCoord = offsetCoordinate(hotspot.lat, hotspot.lng, start.east, start.north);
     const endCoord = offsetCoordinate(hotspot.lat, hotspot.lng, end.east, end.north);
     streetSegments.push({
-      kind: row === 0 ? "avenue" : "street",
-      width: row === 0 ? 6 + stageIndex * 1.5 : 3 + Math.round(density * 2.2),
+      kind: isAgrarian ? (row === 0 ? "road" : "lane") : (row === 0 ? "avenue" : "street"),
+      width: isAgrarian ? (row === 0 ? 4 : 2 + Math.round(density * 1.1)) : (row === 0 ? 6 + stageIndex * 1.5 : 3 + Math.round(density * 2.2)),
       points: [[startCoord.lon, startCoord.lat], [endCoord.lon, endCoord.lat]]
     });
   }
@@ -796,8 +797,8 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
     const startCoord = offsetCoordinate(hotspot.lat, hotspot.lng, start.east, start.north);
     const endCoord = offsetCoordinate(hotspot.lat, hotspot.lng, end.east, end.north);
     streetSegments.push({
-      kind: col === 0 ? "spine" : "street",
-      width: col === 0 ? 7 + stageIndex * 1.5 : 3 + Math.round(density * 2.2),
+      kind: isAgrarian ? (col === 0 ? "road" : "lane") : (col === 0 ? "spine" : "street"),
+      width: isAgrarian ? (col === 0 ? 4 : 2 + Math.round(density * 1.1)) : (col === 0 ? 7 + stageIndex * 1.5 : 3 + Math.round(density * 2.2)),
       points: [[startCoord.lon, startCoord.lat], [endCoord.lon, endCoord.lat]]
     });
   }
@@ -827,22 +828,24 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
     }
   }
 
-  for (let diagonalIndex = -Math.min(blockRows, blockCols); diagonalIndex <= Math.min(blockRows, blockCols); diagonalIndex += 2) {
-    const start = rotatePoint((-blockCols + Math.max(0, diagonalIndex)) * spacingMeters, (-blockRows + Math.max(0, -diagonalIndex)) * spacingMeters, orientation);
-    const end = rotatePoint((blockCols - Math.max(0, -diagonalIndex)) * spacingMeters, (blockRows - Math.max(0, diagonalIndex)) * spacingMeters, orientation);
-    const startCoord = offsetCoordinate(hotspot.lat, hotspot.lng, start.east, start.north);
-    const endCoord = offsetCoordinate(hotspot.lat, hotspot.lng, end.east, end.north);
-    diagonalSegments.push({
-      kind: "connector",
-      width: 3 + Math.round(density * 2),
-      points: [[startCoord.lon, startCoord.lat], [endCoord.lon, endCoord.lat]]
-    });
+  if (!isAgrarian) {
+    for (let diagonalIndex = -Math.min(blockRows, blockCols); diagonalIndex <= Math.min(blockRows, blockCols); diagonalIndex += 2) {
+      const start = rotatePoint((-blockCols + Math.max(0, diagonalIndex)) * spacingMeters, (-blockRows + Math.max(0, -diagonalIndex)) * spacingMeters, orientation);
+      const end = rotatePoint((blockCols - Math.max(0, -diagonalIndex)) * spacingMeters, (blockRows - Math.max(0, diagonalIndex)) * spacingMeters, orientation);
+      const startCoord = offsetCoordinate(hotspot.lat, hotspot.lng, start.east, start.north);
+      const endCoord = offsetCoordinate(hotspot.lat, hotspot.lng, end.east, end.north);
+      diagonalSegments.push({
+        kind: "connector",
+        width: 3 + Math.round(density * 2),
+        points: [[startCoord.lon, startCoord.lat], [endCoord.lon, endCoord.lat]]
+      });
+    }
   }
 
   for (let row = -blockRows; row < blockRows; row += 1) {
     for (let col = -blockCols; col < blockCols; col += 1) {
       const parity = (row + col + manifest.seed + hotspotIndex + stageIndex) % 5;
-      if (parity === 0 && (Math.abs(row) + Math.abs(col)) > 2) {
+      if (parity === 0 && (Math.abs(row) + Math.abs(col)) > (isAgrarian ? 1 : 2)) {
         continue;
       }
       const center = rotatePoint((col + 0.5) * spacingMeters, (row + 0.5) * spacingMeters, orientation);
@@ -850,14 +853,14 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
       const urbanCoreBias = Math.max(0, 1 - ((Math.abs(row) + Math.abs(col)) / Math.max(blockRows, blockCols, 1)));
       buildings.push({
         center: [centerCoord.lon, centerCoord.lat],
-        width: Math.round(16 + parity * 7 + urbanCoreBias * 12),
-        depth: Math.round(14 + ((parity + 1) % 4) * 6 + urbanCoreBias * 11),
-        height: Math.round(10 + (settlementScore * 74) + (stageIndex * 22) + (urbanCoreBias * 42) + (parity * 6))
+        width: Math.round((isAgrarian ? 12 : 16) + parity * (isAgrarian ? 4 : 7) + urbanCoreBias * (isAgrarian ? 8 : 12)),
+        depth: Math.round((isAgrarian ? 10 : 14) + ((parity + 1) % 4) * (isAgrarian ? 3 : 6) + urbanCoreBias * (isAgrarian ? 7 : 11)),
+        height: Math.round((isAgrarian ? 6 : 10) + (settlementScore * (isAgrarian ? 24 : 74)) + (stageIndex * (isAgrarian ? 5 : 22)) + (urbanCoreBias * (isAgrarian ? 10 : 42)) + (parity * (isAgrarian ? 2 : 6)))
       });
     }
   }
 
-  for (let hubIndex = 0; hubIndex < 3; hubIndex += 1) {
+  for (let hubIndex = 0; hubIndex < (isAgrarian ? 2 : 3); hubIndex += 1) {
     const orbital = rotatePoint(Math.cos((hubIndex / 3) * Math.PI * 2) * (spacingMeters * 1.7), Math.sin((hubIndex / 3) * Math.PI * 2) * (spacingMeters * 1.7), orientation + (stageIndex * 0.08));
     const hubCoord = offsetCoordinate(hotspot.lat, hotspot.lng, orbital.east, orbital.north);
     hubs.push({ center: [hubCoord.lon, hubCoord.lat], radius: Math.round(42 + stageIndex * 16 + (hubIndex * 8)) });
@@ -901,14 +904,16 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
     });
   }
 
-  hubs.forEach((hub, hubIndex) => {
-    landmarks.push({
-      kind: stage.label,
-      center: hub.center,
-      radius: Math.round(hub.radius * (1.08 + stageIndex * 0.06)),
-      height: Math.round(18 + settlementScore * 72 + stageIndex * 22 + hubIndex * 12)
+  if (!isAgrarian) {
+    hubs.forEach((hub, hubIndex) => {
+      landmarks.push({
+        kind: stage.label,
+        center: hub.center,
+        radius: Math.round(hub.radius * (1.08 + stageIndex * 0.06)),
+        height: Math.round(18 + settlementScore * 72 + stageIndex * 22 + hubIndex * 12)
+      });
     });
-  });
+  }
 
   for (let plazaIndex = 0; plazaIndex < 3; plazaIndex += 1) {
     const plazaOffset = rotatePoint((plazaIndex - 1) * spacingMeters * 2, 0, orientation);
@@ -920,13 +925,15 @@ function buildUrbanStageScene(manifest, hotspot, hotspotIndex, settlementScore, 
     });
   }
 
-  const districtRoads = streetSegments.filter((segment) => segment.kind === "avenue" || segment.kind === "spine").concat(diagonalSegments);
+  const districtRoads = isAgrarian
+    ? streetSegments.filter((segment) => segment.kind === "road")
+    : streetSegments.filter((segment) => segment.kind === "avenue" || segment.kind === "spine").concat(diagonalSegments);
   const neighborhoodRoads = districtRoads.concat(secondarySegments.filter((_, index) => index % 2 === 0));
-  const blockRoads = neighborhoodRoads.concat(streetSegments.filter((segment) => segment.kind === "street"));
+  const blockRoads = neighborhoodRoads.concat(streetSegments.filter((segment) => isAgrarian ? segment.kind === "lane" : segment.kind === "street"));
   const streetRoads = blockRoads.concat(alleySegments);
-  const districtBuildings = buildings.filter((_, index) => index % 5 === 0);
-  const neighborhoodBuildings = buildings.filter((_, index) => index % 2 === 0);
-  const blockBuildings = buildings.filter((_, index) => index % 4 !== 1);
+  const districtBuildings = buildings.filter((_, index) => isAgrarian ? index % 4 === 0 : index % 5 === 0);
+  const neighborhoodBuildings = buildings.filter((_, index) => isAgrarian ? index % 3 !== 1 : index % 2 === 0);
+  const blockBuildings = buildings.filter((_, index) => isAgrarian ? index % 5 !== 2 : index % 4 !== 1);
   const streetBuildings = buildings;
 
   return {
@@ -1133,7 +1140,7 @@ function buildYearlyStates(manifest, fields) {
   const iceBase = clamp(1 - ((fields.stats.maxElevationMeters - 2000) / 9000), 0.18, 0.92);
   const years = [];
 
-  for (let year = authoredStartYear; year <= endYear; year += 1) {
+  for (let year = startYear; year <= endYear; year += 1) {
     let fromIndex = 0;
     let toIndex = Math.max(visualStates.length - 1, 0);
     for (let index = 0; index < eras.length - 1; index += 1) {
@@ -1158,6 +1165,19 @@ function buildYearlyStates(manifest, fields) {
     const stageConfig = getCivilizationStageConfig(stageRecord.id);
     const stageUrbanMultiplier = stageConfig.builtEnvironmentLevel / 6;
     const preEraBlend = isPreEra ? clamp((year - startYear) / Math.max(authoredStartYear - startYear, 1), 0, 1) : 1;
+    const historicalLocal = stageRecord.builtEnvironmentLevel <= 3
+      ? {
+          facade: year < 1700 ? "#9b7b56" : "#ae8b62",
+          roof: year < 1700 ? "#6f5438" : "#7f6242",
+          road: year < 1700 ? "#8b775b" : "#9a8567",
+          parcel: "#5d4a35",
+          plaza: "#b79d74",
+          transit: "#7e6c52",
+          landmark: "#c7aa74",
+          buildingAlpha: Number((0.3 + (stageUrbanMultiplier * 0.18)).toFixed(3)),
+          infrastructureMix: Number((0.08 + (stageUrbanMultiplier * 0.08)).toFixed(3))
+        }
+      : null;
     const render = {
       ...renderBase,
       globe: {
@@ -1177,8 +1197,9 @@ function buildYearlyStates(manifest, fields) {
       },
       local: {
         ...renderBase.local,
-        buildingAlpha: Number((renderBase.local.buildingAlpha * Math.max(stageUrbanMultiplier, 0.2)).toFixed(3)),
-        infrastructureMix: Number((renderBase.local.infrastructureMix * Math.max(stageUrbanMultiplier, 0.18)).toFixed(3)),
+        ...(historicalLocal || {}),
+        buildingAlpha: Number((((historicalLocal?.buildingAlpha ?? renderBase.local.buildingAlpha)) * Math.max(stageUrbanMultiplier, stageRecord.builtEnvironmentLevel <= 3 ? 0.7 : 0.2)).toFixed(3)),
+        infrastructureMix: Number((((historicalLocal?.infrastructureMix ?? renderBase.local.infrastructureMix)) * Math.max(stageUrbanMultiplier, stageRecord.builtEnvironmentLevel <= 3 ? 0.6 : 0.18)).toFixed(3)),
         sceneMood: isPreEra
           ? `By ${year}, this branch is still in an early-human phase before its first authored divergence era.`
           : renderBase.local.sceneMood
@@ -1464,6 +1485,15 @@ function buildUniverse(universeDir, sourceContext) {
   const fields = generateFields(manifest, sourceContext);
   const localScenes = buildLocalScenes(manifest, fields);
   const yearlyStates = buildYearlyStates(manifest, fields);
+  const persistedYears = yearlyStates.years.filter((entry) => {
+    if (entry.year === yearlyStates.startYear || entry.year === yearlyStates.endYear || entry.year === yearlyStates.authoredStartYear || entry.year === yearlyStates.authoredEndYear) {
+      return true;
+    }
+    if ((manifest.eras || []).some((era) => era.year === entry.year)) {
+      return true;
+    }
+    return entry.year % 50 === 0;
+  });
   const processedDir = path.join(universeDir, "processed");
 
   writeJson(path.join(processedDir, "terrain", "dem-grid.json"), {
@@ -1507,7 +1537,8 @@ function buildUniverse(universeDir, sourceContext) {
     authoredEndYear: yearlyStates.authoredEndYear,
     model: yearlyStates.model,
     count: yearlyStates.count,
-    years: yearlyStates.years.map((entry) => ({
+    availableYearCount: persistedYears.length,
+    years: persistedYears.map((entry) => ({
       year: entry.year,
       eraIndex: entry.eraIndex,
       nextEraIndex: entry.nextEraIndex,
@@ -1519,7 +1550,7 @@ function buildUniverse(universeDir, sourceContext) {
       }
     }))
   });
-  yearlyStates.years.forEach((entry) => {
+  persistedYears.forEach((entry) => {
     writeJson(path.join(processedDir, "history", "years", `${entry.year}.json`), entry);
     ["surface", "climate", "settlement"].forEach((layer) => {
       const tileDir = path.join(processedDir, "history", "tiles", String(entry.year), layer, "0", "0");
@@ -1570,12 +1601,6 @@ function buildUniverse(universeDir, sourceContext) {
       settlementFields: "./processed/settlement/corridor-grid.json",
       localScenes: "./processed/settlement/local-scenes.json",
       yearlyIndex: "./processed/history/yearly-index.json",
-      yearlyStateTemplate: "./processed/history/years/{year}.json",
-      yearlyTileTemplates: {
-        surface: "./processed/history/tiles/{year}/surface/{z}/{x}/{y}.svg",
-        climate: "./processed/history/tiles/{year}/climate/{z}/{x}/{y}.svg",
-        settlement: "./processed/history/tiles/{year}/settlement/{z}/{x}/{y}.svg"
-      },
       riverNetwork: "./processed/hydrology/river-network.json",
       terrainQuantizedMeshLayer: "./processed/terrain/quantized-mesh/layer.json",
       terrainQuantizedMeshTiles: "./processed/terrain/quantized-mesh/{z}/{x}/{y}.terrain",

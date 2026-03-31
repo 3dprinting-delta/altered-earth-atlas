@@ -379,6 +379,7 @@ function buildRuntimeLocalScenes(manifest) {
         settlementScore: Number((0.34 + ((hotspotHash % 11) * 0.045)).toFixed(3)),
         stageScenes: CLIENT_STAGE_ORDER.map((stageId, stageIndex) => {
           const config = CLIENT_STAGE_CONFIG[stageId];
+          const isAgrarian = stageId === "agrarian";
           const focus = {
             lat: Number((hotspot.lat + baseOffset).toFixed(6)),
             lng: Number((hotspot.lng - baseOffset).toFixed(6))
@@ -394,8 +395,8 @@ function buildRuntimeLocalScenes(manifest) {
           for (let index = 0; index < segmentCount; index += 1) {
             const spread = (index - (segmentCount / 2)) * (0.004 + (stageIndex * 0.0008));
             roads.push({
-              kind: stageIndex <= 2 ? "trail" : "street",
-              width: stageIndex <= 2 ? 2 : 4 + Math.max(0, stageIndex - 3),
+              kind: stageIndex <= 2 ? "trail" : (isAgrarian ? "lane" : "street"),
+              width: stageIndex <= 2 ? 2 : (isAgrarian ? 3 : 4 + Math.max(0, stageIndex - 3)),
               points: [
                 [Number((focus.lng - 0.006).toFixed(6)), Number((focus.lat + spread).toFixed(6))],
                 [Number((focus.lng + 0.006).toFixed(6)), Number((focus.lat + spread).toFixed(6))]
@@ -414,7 +415,7 @@ function buildRuntimeLocalScenes(manifest) {
               ]
             });
           }
-          const buildingCount = stageIndex <= 1 ? 0 : stageIndex === 2 ? 6 : 12 + (stageIndex * 8);
+          const buildingCount = stageIndex <= 1 ? 0 : stageIndex === 2 ? 6 : isAgrarian ? 8 : 12 + (stageIndex * 8);
           for (let index = 0; index < buildingCount; index += 1) {
             const angle = (index / Math.max(buildingCount, 1)) * Math.PI * 2;
             const distance = 0.0015 + ((index % 5) * 0.0008) + (stageIndex * 0.0002);
@@ -423,9 +424,9 @@ function buildRuntimeLocalScenes(manifest) {
                 Number((focus.lng + (Math.cos(angle) * distance)).toFixed(6)),
                 Number((focus.lat + (Math.sin(angle) * distance)).toFixed(6))
               ],
-              width: stageIndex <= 2 ? 10 : 14 + (stageIndex * 2),
-              depth: stageIndex <= 2 ? 9 : 12 + (stageIndex * 2),
-              height: stageIndex <= 2 ? 7 + (index % 4) : 20 + (stageIndex * 16) + (index % 7)
+              width: stageIndex <= 2 ? 10 : isAgrarian ? 11 + (index % 3) : 14 + (stageIndex * 2),
+              depth: stageIndex <= 2 ? 9 : isAgrarian ? 10 + (index % 2) : 12 + (stageIndex * 2),
+              height: stageIndex <= 2 ? 7 + (index % 4) : isAgrarian ? 8 + (index % 5) : 20 + (stageIndex * 16) + (index % 7)
             });
           }
           if (stageIndex >= 4) {
@@ -758,6 +759,19 @@ function synthesizeYearState(manifest, yearCatalog, year) {
   const stageConfig = stageRecord.config;
   const stageUrbanMultiplier = stageConfig.builtEnvironmentLevel / 6;
   const preEraBlend = isPreEra ? clamp((year - startYear) / Math.max(authoredStartYear - startYear, 1), 0, 1) : 1;
+  const historicalLocal = stageRecord.builtEnvironmentLevel <= 3
+    ? {
+        facade: year < 1700 ? "#9b7b56" : "#ae8b62",
+        roof: year < 1700 ? "#6f5438" : "#7f6242",
+        road: year < 1700 ? "#8b775b" : "#9a8567",
+        parcel: "#5d4a35",
+        plaza: "#b79d74",
+        transit: "#7e6c52",
+        landmark: "#c7aa74",
+        buildingAlpha: 0.3 + (stageUrbanMultiplier * 0.18),
+        infrastructureMix: 0.08 + (stageUrbanMultiplier * 0.08)
+      }
+    : null;
   const render = {
     ...renderBase,
     globe: {
@@ -771,8 +785,9 @@ function synthesizeYearState(manifest, yearCatalog, year) {
     },
     local: {
       ...renderBase.local,
-      buildingAlpha: Number((renderBase.local.buildingAlpha * Math.max(stageUrbanMultiplier, 0.2)).toFixed(3)),
-      infrastructureMix: Number((renderBase.local.infrastructureMix * Math.max(stageUrbanMultiplier, 0.18)).toFixed(3)),
+      ...(historicalLocal || {}),
+      buildingAlpha: Number((((historicalLocal?.buildingAlpha ?? renderBase.local.buildingAlpha)) * Math.max(stageUrbanMultiplier, stageRecord.builtEnvironmentLevel <= 3 ? 0.7 : 0.2)).toFixed(3)),
+      infrastructureMix: Number((((historicalLocal?.infrastructureMix ?? renderBase.local.infrastructureMix)) * Math.max(stageUrbanMultiplier, stageRecord.builtEnvironmentLevel <= 3 ? 0.6 : 0.18)).toFixed(3)),
       sceneMood: isPreEra ? `By ${year}, this branch is still in an early-human phase before its first authored divergence era.` : renderBase.local.sceneMood
     }
   };
@@ -1307,17 +1322,21 @@ function renderLocalDetailScene(manifest) {
   const yearValue = state.activeYearState?.year ?? state.currentYear ?? 0;
   const earlySettlement = stageLevel <= 2;
   const agrarianSettlement = stageLevel === 3;
-  const allRoads = visibleTiers.flatMap((tier) => tier.roads || []).filter((road) => !earlySettlement || road.kind !== "avenue");
+  const preIndustrial = yearValue < 1760;
+  const allRoads = visibleTiers
+    .flatMap((tier) => tier.roads || [])
+    .filter((road) => !earlySettlement || (road.kind !== "avenue" && road.kind !== "spine"))
+    .filter((road) => !preIndustrial || (road.kind !== "avenue" && road.kind !== "spine" && road.kind !== "connector"));
   const allBuildings = visibleTiers.flatMap((tier) => tier.buildings || []).filter((_, index) => {
     if (earlySettlement) return index < 8;
-    if (agrarianSettlement) return index % 2 === 0;
+    if (agrarianSettlement) return index < 18 && index % 3 !== 1;
     if (yearValue < 1900) return index % 3 !== 1;
     return true;
   });
   const allHubs = visibleTiers.flatMap((tier) => tier.hubs || []);
-  const allLandmarks = stageLevel >= 4 ? visibleTiers.flatMap((tier) => tier.landmarks || []) : [];
+  const allLandmarks = stageLevel >= 4 && yearValue >= 1760 ? visibleTiers.flatMap((tier) => tier.landmarks || []) : [];
   const allPlazas = visibleTiers.flatMap((tier) => tier.plazas || []);
-  const allParcels = visibleTiers.flatMap((tier) => tier.parcels || []);
+  const allParcels = yearValue >= 1200 ? visibleTiers.flatMap((tier) => tier.parcels || []) : [];
   const allWater = visibleTiers.flatMap((tier) => tier.water || []);
   const allTransit = stageLevel >= 4 && yearValue >= 1880 ? visibleTiers.flatMap((tier) => tier.transit || []) : [];
   const allGreenways = visibleTiers.flatMap((tier) => tier.greenways || []);
@@ -1427,7 +1446,7 @@ function renderLocalDetailScene(manifest) {
   });
 
   allBuildings.forEach((building, index) => {
-    const height = building.height;
+    const height = agrarianSettlement ? Math.min(building.height, 18) : (yearValue < 1760 ? Math.min(building.height, 28) : building.height);
     const tintSeed = hashString(`${manifest.seed}:${state.activeYearState?.civilizationStage || state.eraIndex}:${index}`);
     const tintMix = 0.2 + ((tintSeed % 5) * 0.12);
     const buildingTone = index % 3 === 0 ? roofColor : facadeColor.brighten(tintMix * 0.3, new Cesium.Color());
@@ -1888,6 +1907,18 @@ elements.loadButton.addEventListener("click", async () => {
   state.currentYear = null;
   state.hasExplicitYear = false;
   await render();
+});
+
+elements.seedInput?.addEventListener("keydown", async (event) => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    const numeric = Number.parseInt(elements.seedInput.value || "1", 10);
+    state.seed = Number.isNaN(numeric) || numeric < 1 ? 1 : numeric;
+    state.eraIndex = 0;
+    state.currentYear = null;
+    state.hasExplicitYear = false;
+    await render();
+  }
 });
 
 elements.previousButton.addEventListener("click", async () => {
